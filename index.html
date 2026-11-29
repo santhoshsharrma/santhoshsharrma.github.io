@@ -6,296 +6,476 @@
 <title>Santhosh Sharma — Backend Software Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Jost:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#eee6d3;--ink:#1c1915;--mute:#675e4f;--rule:#c4b595;--red:#b3341f;--card:#f7f1e2;--xp:#f1c9a5;--ve:#bccbdc;--li:#cdd8b0;--sk:#e6c3bf;--ed:#ead9a2;--ac:#d3c4d6;--ab:#c9dcd3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#14120e;--ink:#e9e0cb;--mute:#9a907b;--rule:#4a4334;--red:#e2573f;--card:#1c1a14;--xp:#3a281a;--ve:#1b2633;--li:#232b17;--sk:#35201e;--ed:#33290f;--ac:#2a2030;--ab:#1a2a25;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#14120e;--ink:#e9e0cb;--mute:#9a907b;--rule:#4a4334;--red:#e2573f;--card:#1c1a14;--xp:#3a281a;--ve:#1b2633;--li:#232b17;--sk:#35201e;--ed:#33290f;--ac:#2a2030;--ab:#1a2a25;color-scheme:dark}
+:root{--iv:#efe9db;--iv2:#e4d9bf;--ink:#14120e;--no:#100f0c;--au:#a8864a;--au2:#d8bd86;--mu:#6b6558;--th:linear-gradient(90deg,#4a2170,#c2321f 40%,#ff8a1f 72%,#ffe9a8);--sp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='5'/%3E%3CfeColorMatrix values='9 0 0 0 -5.9 9 0 0 0 -5.9 9 0 0 0 -5.9 9 0 0 0 -5.8'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23s)'/%3E%3C/svg%3E");box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:12px}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 14.5px/1.75 "JetBrains Mono","Cascadia Mono",Consolas,monospace;overflow-x:hidden}
-a{color:inherit;text-underline-offset:3px}a:hover{color:var(--red)}
-h1,h2,h3,.big{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700}
-.wrap{max-width:1060px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
-button{font:inherit;color:inherit;background:var(--card);border:2px solid var(--ink);cursor:pointer}
-button:hover{background:var(--ink);color:var(--paper)}
-/* three-dot nav */
-#mn{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:16px;z-index:60;width:46px;height:46px;display:flex;gap:4px;align-items:center;justify-content:center;box-shadow:3px 3px 0 var(--ink)}
-#mn i{width:6px;height:6px;border-radius:50%;background:currentColor}
-#menu{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));right:16px;z-index:60;width:min(290px,calc(100vw - 32px))}
-#menu[hidden]{display:none}
-#menu a{display:flex;gap:10px;padding:7px 0;text-decoration:none;border-bottom:1px dotted var(--mute)}
-#menu a b{color:var(--red);font-weight:400;width:22px}
-#menu .f{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;color:var(--mute)}
-#menu .f button{padding:1px 8px}
-/* window */
-.w{border:2px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink);position:relative;min-width:0}
-.w>.t{background:var(--ink);color:var(--paper);padding:2px 10px;font-size:12px;display:flex;justify-content:space-between;gap:10px}
-.w>.b{padding:16px}
-.chip{display:inline-block;background:var(--ink);color:var(--paper);padding:0 7px;font-size:12px}
-.chip.r{background:var(--red);color:#fff}
-/* sections */
-.s{position:relative;overflow:hidden;padding:64px 0;background:var(--bg,var(--paper))}
-.s::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:radial-gradient(circle,var(--ink) 1.3px,transparent 1.8px) 0 0/8px 8px;opacity:.55}
-.ht{position:absolute;width:420px;height:420px;pointer-events:none;background:radial-gradient(circle,var(--ink) 1.3px,transparent 1.8px) 0 0/7px 7px;-webkit-mask-image:radial-gradient(circle,#000,transparent 68%);mask-image:radial-gradient(circle,#000,transparent 68%);opacity:.4;right:-90px;top:-70px}
-.ht.l{right:auto;left:-110px;top:auto;bottom:-120px}
-h1{font-size:clamp(64px,11vw,140px);line-height:.88;margin:14px 0 22px;letter-spacing:-.02em}
-h1 i{font-style:normal;color:var(--red)}
-h2,h3{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:10px 0 18px;max-width:20ch}
-h3{max-width:26ch}
-h4{margin:16px 0 2px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
-p{margin:0 0 12px;max-width:62ch}
-.lede{font:600 clamp(24px,3vw,34px)/1.1 "Cormorant Garamond",serif;margin:0 0 18px;max-width:20ch}
-.ver{font-size:12px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.cta a{border:2px solid var(--ink);padding:6px 14px;text-decoration:none;background:var(--card)}
-.cta a.p{background:var(--ink);color:var(--paper)}.cta a:hover{background:var(--red);border-color:var(--red);color:#fff}
-canvas{width:100%;image-rendering:pixelated;display:block;background:var(--card);border:1px solid var(--ink)}
-.two{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:start}
-.stack{font-size:12.5px;color:var(--mute);margin:12px 0}
-.lim{border-left:3px solid var(--red);padding-left:12px;font-size:13.5px}
-.note{font-size:12px;color:var(--mute);margin:8px 0 0}
-/* dotted bars */
-.bars .r{display:grid;grid-template-columns:150px 1fr 66px;gap:8px;align-items:center;margin:7px 0;font-size:12.5px}
-.bars .t{height:16px;position:relative;border:1px solid var(--ink);background:radial-gradient(circle,var(--rule) 1.3px,transparent 1.7px) 0 0/5px 5px}
-.bars .t i{position:absolute;left:0;top:0;bottom:0;width:0;background:radial-gradient(circle,var(--ink) 1.6px,transparent 2px) 0 0/5px 5px}
-.bars .f .t i{background:radial-gradient(circle,var(--red) 1.6px,transparent 2px) 0 0/5px 5px}
-.bars .n{text-align:right;font-weight:700}
-.auc .t::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:2px solid var(--red)}
-dl.k{margin:12px 0 0}dl.k div{display:flex;gap:8px}dl.k div::before{content:"";order:1;flex:1;border-bottom:1px dotted var(--mute);transform:translateY(-5px)}dl.k dd{order:2;margin:0;font-weight:700}
-/* rank */
-.ctl{display:flex;gap:10px;align-items:center;font-size:12.5px;margin:10px 0 2px}.ctl input{flex:1;accent-color:var(--red)}
-pre{margin:0;font:12.5px/1.55 "JetBrains Mono",monospace;white-space:pre;overflow-x:auto}
-pre.out{white-space:pre-wrap;margin-top:6px}
-/* request path */
-.path{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px}
-.path>div{padding:14px;border-right:2px dotted var(--ink);font-size:12.5px;line-height:1.6}
-.path>div:last-child{border:0}
-.path b{display:block;color:var(--red);font-size:12px;letter-spacing:.1em}
-/* matrix */
-table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{padding:5px 8px;border-bottom:1px dotted var(--mute);text-align:center}
-th{font-weight:400;color:var(--mute);font-size:11.5px}
-td:first-child,th:first-child{text-align:left}
-td.y{color:var(--red);font-size:18px;line-height:1}
-td.n{color:var(--rule)}
-.b.cat{padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
-.cat>div{padding:14px 16px;border:1px dotted var(--mute);margin:-1px 0 0 -1px;font-weight:700}
-.cat small{display:block;color:var(--mute);font-weight:400;font-size:12px}
-@media(max-width:780px){.b.cat{grid-template-columns:1fr}}
-/* timeline */
-.tl{display:grid;grid-template-columns:repeat(15,1fr);gap:2px;text-align:center;font-size:10.5px;color:var(--mute);margin:6px 0 26px}
-.tl span{display:block;width:12px;height:12px;border-radius:50%;margin:0 auto 3px;background:radial-gradient(circle,var(--rule) 40%,transparent 45%)}
-.tl .e span{background:var(--red);width:15px;height:15px}
-.rec{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:12px 0;border-top:1px dotted var(--ink)}
-.rec time{color:var(--mute);font-size:12.5px}.rec p{margin:2px 0 0;font-size:13.5px}
-.nodes{display:flex;gap:0;align-items:center;margin:26px 0 6px;flex-wrap:wrap}
-.nodes span.nd{border:2px solid var(--ink);background:var(--card);padding:6px 12px;font-size:13px}
-.nodes em{flex:0 0 46px;height:2px;background:radial-gradient(circle,var(--ink) 1.3px,transparent 1.8px) 0 0/6px 6px;position:relative;font-style:normal}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:22px;font-size:13px}
-.facts div{border-top:2px solid var(--ink);padding-top:6px}.facts small{display:block;color:var(--mute);text-transform:uppercase;letter-spacing:.1em;font-size:11px}
-.big{font-size:clamp(44px,9vw,110px);line-height:.95;margin:0 0 18px}
-.dark{background:var(--ink);color:var(--paper)}.dark a:hover{color:var(--paper);opacity:.7}.dark .ht{background:radial-gradient(circle,var(--paper) 1.3px,transparent 1.8px) 0 0/7px 7px}.dark::before{background:radial-gradient(circle,var(--paper) 1.3px,transparent 1.8px) 0 0/8px 8px}
-footer{margin-top:40px;font-size:12px;opacity:.7;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
-@media(max-width:780px){.hero,.two{grid-template-columns:1fr}.path{grid-template-columns:1fr 1fr}.path>div{border:0;border-bottom:2px dotted var(--ink)}.bars .r{grid-template-columns:100px 1fr 58px}.rec{grid-template-columns:1fr;gap:2px}.w{box-shadow:4px 4px 0 var(--ink)}.tl{font-size:9px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--iv);color:var(--ink);font:400 17px/1.62 "Jost",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-underline-offset:4px}
+.bd,h1,h2,h3,.big{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:400}
+.k{font:400 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.gr{position:relative}.gr::before{content:"";position:absolute;inset:0;background:var(--sp);pointer-events:none;opacity:.07;filter:invert(1)}
+.no.gr::before{filter:none;opacity:.09}
+.gr>*{position:relative}
+.no{background:var(--no);color:var(--iv)}.no .k{color:#9c9484}
+.rb{height:10px;background:var(--th);-webkit-mask-image:radial-gradient(circle,#000 1.5px,transparent 2.1px);-webkit-mask-size:5px 5px;mask-image:radial-gradient(circle,#000 1.5px,transparent 2.1px);mask-size:5px 5px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+/* header + index */
+#hd{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:95;display:flex;justify-content:space-between;align-items:center;padding:20px 28px;mix-blend-mode:difference;color:#fff;pointer-events:none}
+#hd>*{pointer-events:auto}
+.wm{font:500 12px "Jost",sans-serif;letter-spacing:.34em;text-transform:uppercase;text-decoration:none}
+#mn{width:44px;height:44px;border:1px solid currentColor;border-radius:50%;background:none;color:inherit;display:flex;gap:4px;align-items:center;justify-content:center;cursor:pointer}
+#mn i{width:5px;height:5px;border-radius:50%;background:currentColor}
+#ix{position:fixed;inset:0;z-index:92;background:var(--no);display:flex;flex-direction:column;justify-content:center;padding:0 8vw;opacity:0;pointer-events:none;transition:opacity .45s}
+#ix.o{opacity:1;pointer-events:auto}
+#ix a{display:flex;gap:18px;align-items:baseline;text-decoration:none;color:var(--iv);font:italic 400 clamp(36px,7.5vw,88px)/1.12 "Bodoni Moda",serif}
+#ix a small{font:400 11px "JetBrains Mono",monospace;color:var(--au2);letter-spacing:.14em}
+#ix a:hover{color:var(--au2)}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:110px 6vw 70px;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vh;width:60vw;height:80vh;pointer-events:none;background:radial-gradient(circle,var(--ink) 1.3px,transparent 1.9px) 0 0/8px 8px;-webkit-mask-image:radial-gradient(closest-side,#000,transparent);mask-image:radial-gradient(closest-side,#000,transparent);opacity:.2}
+.hw{display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:center;width:100%;max-width:1300px;margin:auto;z-index:1}
+h1{font-size:clamp(56px,8.6vw,136px);line-height:.93;letter-spacing:-.03em;margin:14px 0 22px}
+h1 i{color:var(--au);font-style:normal}
+.ld{font-size:clamp(24px,2.8vw,38px);line-height:1.15;margin:0 0 16px;font-style:italic}
+.sub{max-width:44ch;margin:0 0 26px;color:#3b372e}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px}
+.b{border:1px solid var(--ink);padding:10px 22px;text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;transition:background .3s,color .3s}
+.b.p,.b:hover{background:var(--ink);color:var(--iv)}.b.p:hover{background:var(--au);border-color:var(--au)}
+.fx{display:grid;grid-template-columns:repeat(4,1fr);gap:0 18px;margin:0}
+.fx div{border-top:1px solid var(--ink);padding-top:8px}.fx dt{font:400 10.5px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}.fx dd{margin:0;font-size:15px;line-height:1.35}
+canvas.or{width:min(100%,540px);image-rendering:pixelated;display:block;margin:auto}
+/* about */
+.ab{padding:18vh 6vw}.abw{max-width:1300px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}
+
+.ab p{margin:0 0 20px;color:#d6cfbf;font-size:18px}.ab b{color:var(--au2);font-weight:500}
+/* stacking project cards */
+.pjs{padding:14vh 6vw 10vh}.pjh{max-width:1300px;margin:0 auto 5vh;display:flex;justify-content:space-between;align-items:end}
+.stk{max-width:1300px;margin:auto}
+.card{border-radius:4px;margin-bottom:6vh;transform-origin:top center;will-change:transform}
+.c1{background:var(--iv2)}.c2{background:var(--no);color:var(--iv)}.c3{background:#cfb98a}
+.ci{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5vw;padding:3.2vw}
+.fg{margin:0}.fg canvas{width:100%;image-rendering:pixelated;display:block;border:1px solid var(--au)}.fg figcaption{margin-top:10px}
+.c2 .k{color:#9c9484}
+.card h3{font-size:clamp(28px,3.3vw,46px);line-height:1.08;letter-spacing:-.02em;margin:8px 0 18px}
+.card h5{margin:14px 0 2px;font:400 11px "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--au)}.c2 h5{color:var(--au2)}
+.card p{margin:0 0 6px;font-size:15.5px;line-height:1.55}
+.nums{display:flex;gap:30px;flex-wrap:wrap;margin:18px 0 12px;border-top:1px solid currentColor;padding-top:12px}
+.nums b{display:block;font:400 clamp(26px,2.8vw,38px)/1 "Bodoni Moda",serif}.nums span{font:400 10.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.st{font:400 12px "JetBrains Mono",monospace;opacity:.75;margin:8px 0 10px}
+.lnk{display:inline-block;border-bottom:1px solid var(--au);text-decoration:none;margin-right:18px;font-weight:500}
+@media(min-width:900px){.card{position:sticky;top:calc(74px + var(--i)*16px)}}
+/* skills */
+.sec{padding:16vh 6vw}.sw{max-width:1300px;margin:auto}
+h2.hd{font-size:clamp(36px,5.4vw,80px);line-height:1;letter-spacing:-.025em;margin:12px 0 6vh}
+.sr{display:grid;grid-template-columns:200px 1fr;gap:12px 30px;border-top:1px solid rgba(216,189,134,.4);padding:22px 0}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px 24px}
+.sk{display:flex;align-items:center;gap:12px;font-size:17px}
+.ic{width:32px;height:32px;flex:none;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;color:var(--au2)}
+.pd{margin-left:auto;display:flex;gap:4px}.pd b{width:6px;height:6px;border-radius:50%;border:1px solid #5f594c}.pd b.on{background:var(--au2);border-color:var(--au2)}
+.lg{display:flex;gap:22px;flex-wrap:wrap;margin:-3vh 0 4vh}
+/* education, achievements */
+.ed{display:grid;grid-template-columns:200px 1fr 260px;gap:12px 30px;border-top:1px solid var(--ink);padding:24px 0;align-items:start}
+.ed h3{font-size:clamp(24px,2.6vw,36px);line-height:1.15;margin:0 0 8px}.ed p{margin:0 0 6px;max-width:60ch}
+.dots{height:12px;background:radial-gradient(circle,#c9bd9f 1.4px,transparent 1.9px) 0 0/6px 6px;position:relative;margin:6px 0}.dots i{position:absolute;inset:0 auto 0 0;background:radial-gradient(circle,var(--au) 1.7px,transparent 2.2px) 0 0/6px 6px}
+.ac{display:grid;grid-template-columns:200px 1fr;gap:6px 30px;border-top:1px solid rgba(216,189,134,.4);padding:24px 0}
+.ac time{font:italic 400 clamp(28px,3vw,42px)/1 "Bodoni Moda",serif;color:var(--au2)}
+.ac h4{margin:0 0 6px;font:400 clamp(22px,2.4vw,32px)/1.2 "Bodoni Moda",serif}.ac p{margin:0;max-width:64ch;color:#cfc8b8}.ac a{color:var(--au2)}
+/* contact */
+.fin{padding:18vh 6vw 6vh;background:linear-gradient(var(--iv2),#d8bd86 70%,#c49a55)}
+.big{font-style:italic;font-size:clamp(70px,16vw,260px);line-height:.88;letter-spacing:-.035em;margin:10px 0 7vh}
+.lk{display:flex;gap:30px;flex-wrap:wrap;font-weight:500;font-size:18px}.lk a{text-decoration:none;border-bottom:1px solid var(--ink)}
+.fo{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:12vh}
+@media(max-width:899px){.hw,.abw,.ci,.sr,.ed,.ac{grid-template-columns:1fr}.fx{grid-template-columns:1fr 1fr;gap:14px 18px}.hero{padding-top:100px}canvas.or{width:min(100%,380px)}.card{margin-bottom:4vh}.ci{padding:22px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+.bd,h1,h2,h3,h4,.big,.nums b,.ac time,.ac h4,#ix a,.lead{font-family:"Bodoni Moda","Didot",Georgia,serif;font-weight:500;font-style:normal;font-optical-sizing:none;font-variation-settings:"opsz" 30}
+.card h3{font-weight:600}
+.sh{font-size:clamp(38px,5vw,72px);line-height:1;letter-spacing:-.01em;margin:0 0 5vh}
+.abw>div:first-child{position:sticky;top:110px;align-self:start}
+.lead{font-size:clamp(24px,2.8vw,40px);line-height:1.25;margin:0;color:#d6cfbf}
+.gp{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}
+.g{text-align:center}.fan{position:relative;height:300px}
+.th{position:absolute;left:28%;top:34px;width:44%;background:#fff;border-radius:14px;padding:8px;box-shadow:0 8px 22px rgba(20,18,14,.2);text-decoration:none;color:var(--ink);transition:transform .55s cubic-bezier(.2,.7,.2,1);transform:translateX(calc(var(--x)*var(--s,1))) translateY(var(--y)) rotate(calc(var(--r)*var(--s,1)))}
+.g:hover .th{--s:1.14}
+.th canvas{width:100%;border-radius:8px;image-rendering:pixelated;display:block}
+.th span{display:block;margin-top:7px;font:400 9.5px/1.3 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.gt{font-size:clamp(24px,2.3vw,32px);line-height:1.15;margin:8px 0 10px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+.gl{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.9}.gl a{text-decoration:none;border-bottom:1px solid var(--au)}
+.nw{display:grid;grid-template-columns:230px 1fr;gap:10px 30px;border-top:1px solid var(--ink);padding:26px 0}
+.nw h4{margin:0 0 6px;font-size:clamp(22px,2.4vw,32px);line-height:1.2}.nw p{margin:0 0 10px;max-width:60ch}
+@media(max-width:899px){.gp,.nw{grid-template-columns:1fr}.abw>div:first-child{position:static}.fan{max-width:340px;margin:0 auto}}
+
+/* project pages */
+#home[hidden],#pj[hidden]{display:none}
+.pg{padding:170px 6vw 12vh;min-height:100vh;background:var(--iv)}
+.pw{max-width:780px;margin:auto}
+.pg h1{font-size:clamp(40px,6.2vw,88px);line-height:1.02;margin:12px 0 24px;letter-spacing:-.015em;font-weight:500}
+.pg .lede{font:italic 500 clamp(21px,2.3vw,30px)/1.35 "Bodoni Moda",serif;margin:0 0 34px;color:#3b372e}
+.pg .fx{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 0 38px}
+.pg .fg{margin:0 0 10px}.pg .fg canvas{width:100%;height:auto;image-rendering:pixelated;display:block;border:1px solid var(--au)}
+.pg .nums{margin:30px 0 0}
+.dv{color:var(--au)}
+.pb h2{font-size:clamp(26px,2.8vw,36px);line-height:1.15;margin:60px 0 14px;letter-spacing:-.01em;font-weight:500}
+.pb p{margin:0 0 18px;font-size:18px;line-height:1.75;max-width:66ch}
+.pb ul{margin:0 0 20px;padding:0;list-style:none;max-width:66ch}
+.pb li{position:relative;padding:9px 0 9px 26px;border-top:1px solid rgba(20,18,14,.12);font-size:17px;line-height:1.65}
+.pb li::before{content:"";position:absolute;left:0;top:26px;width:12px;height:1px;background:var(--au)}
+.pb code{font:400 .84em "JetBrains Mono",monospace;background:var(--iv2);padding:1px 6px;border-radius:2px}
+.pb b{font-weight:500}
+.end{margin-top:72px;padding-top:30px;border-top:1px solid var(--ink);display:flex;gap:12px;flex-wrap:wrap}
+#bk{display:none;width:60px;height:60px;border:1.5px solid currentColor;border-radius:50%;align-items:center;justify-content:center;color:inherit;text-decoration:none;transition:transform .3s}
+#bk:hover{transform:translateX(-4px)}
+#bk svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+body.on-pj #bk{display:flex}body.on-pj .wm{display:none}
+.pb .rd li{padding:16px 0 16px 26px}.pb .rd li::before{top:28px}
+.pb .rd q{font:italic 500 1.06em "Bodoni Moda",serif;quotes:"“" "”"}
+.go{cursor:pointer}.g .gt.go:hover{color:var(--au)}
+#pick{position:fixed;inset:0;z-index:96;background:var(--no);color:var(--iv);display:flex;align-items:center;justify-content:center;padding:0 6vw;opacity:0;transition:opacity .3s}
+#pick[hidden]{display:none}#pick.o{opacity:1}
+#pkx{position:absolute;top:calc(20px + env(safe-area-inset-top,0px));right:28px;width:60px;height:60px;border:1.5px solid var(--iv);border-radius:50%;background:none;color:var(--iv);font-size:26px;cursor:pointer;line-height:1}
+#pkx:hover{background:var(--iv);color:var(--no)}
+#pkc{width:100%;max-width:1100px;max-height:100svh;overflow:auto;padding:90px 0 40px}
+#pick .k{color:var(--au2)}
+#pkc .k,#pkc h2{text-align:center}
+#pkc h2{font:400 clamp(26px,3.4vw,46px)/1.15 "Jost",sans-serif;letter-spacing:.01em;margin:12px 0 5vh;color:var(--iv)}
+.pcs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,320px));gap:clamp(16px,2.4vw,34px);justify-content:center}
+.pc{display:flex;flex-direction:column;text-decoration:none;color:var(--iv);border:1px solid rgba(216,189,134,.35);padding:14px;background:rgba(255,255,255,.02);transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .3s,background .3s}
+.pc canvas{width:100%;aspect-ratio:3/4;image-rendering:pixelated;display:block;filter:saturate(.8) brightness(.85);transition:filter .4s}
+.pc .tx{display:flex;flex-direction:column;flex:1}
+.pc .nm{font:500 14px/1.45 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:18px 0 18px}
+.pc .rd2{margin-top:auto;align-self:flex-start;border:1px solid var(--iv);padding:9px 20px;font:400 12px "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:background .3s,color .3s}
+.pc:hover{transform:translateY(-8px);border-color:var(--au2);background:rgba(216,189,134,.07)}
+.pc:hover canvas{filter:none}
+.pc:hover .rd2{background:var(--iv);color:var(--no)}
+@media(max-width:700px){.pcs{grid-template-columns:1fr}.pc{flex-direction:row;gap:16px;align-items:center}.pc canvas{width:96px;flex:none}.pc .nm{margin:0 0 12px}.pc .rd2{padding:7px 14px}}
 </style>
 </head>
 <body id="top">
-<button id="mn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-<nav id="menu" class="w" hidden aria-label="Sections"><div class="t"><span>menu</span><span>6 sections</span></div><div class="b">
-<a href="#about"><b>01</b>About me</a><a href="#projects"><b>02</b>My projects</a><a href="#skills"><b>03</b>My skills</a><a href="#education"><b>04</b>My education</a><a href="#achievements"><b>05</b>My achievements</a><a href="#contact"><b>06</b>Contact</a>
-<div class="f"><button id="th" aria-label="Toggle light or dark">◐ THEME</button></div></div></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-java" viewBox="0 0 32 32"><path d="M7 14h14v6a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5zM21 15h2a3 3 0 0 1 0 6h-2M12 5c-2 2 2 3 0 5M17 5c-2 2 2 3 0 5"/></symbol>
+<symbol id="i-py" viewBox="0 0 32 32"><rect x="4" y="4" width="15" height="15" rx="5"/><rect x="13" y="13" width="15" height="15" rx="5"/><circle cx="9" cy="9" r="1"/><circle cx="23" cy="23" r="1"/></symbol>
+<symbol id="i-sql" viewBox="0 0 32 32"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v16c0 2 4.5 4 10 4s10-2 10-4V8M6 16c0 2 4.5 4 10 4s10-2 10-4"/></symbol>
+<symbol id="i-pg" viewBox="0 0 32 32"><ellipse cx="14" cy="8" rx="9" ry="4"/><path d="M5 8v16c0 2 4 4 9 4s9-2 9-4V8M5 16c0 2 4 4 9 4s9-2 9-4M25 12c4 0 4 8 0 8"/></symbol>
+<symbol id="i-redis" viewBox="0 0 32 32"><path d="M16 4l12 5-12 5-12-5zM4 14l12 5 12-5M4 20l12 5 12-5"/></symbol>
+<symbol id="i-dock" viewBox="0 0 32 32"><path d="M3 17h25c0 5-4 9-12 9S5 23 3 17zM7 12h4v4H7zM12 12h4v4h-4zM17 12h4v4h-4zM12 7h4v4h-4z"/></symbol>
+<symbol id="i-spring" viewBox="0 0 32 32"><path d="M27 5C13 5 6 12 6 20c0 4 3 7 7 7 8 0 14-8 14-22zM8 28c3-9 9-13 16-16"/></symbol>
+<symbol id="i-rest" viewBox="0 0 32 32"><path d="M11 5C6 5 8 13 4 16c4 3 2 11 7 11M21 5c5 0 3 8 7 11-4 3-2 11-7 11M13 16h6M17 13l3 3-3 3"/></symbol>
+<symbol id="i-fast" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M17 7l-6 10h5l-1 8 7-11h-5z"/></symbol>
+<symbol id="i-torch" viewBox="0 0 32 32"><path d="M16 4c0 5 7 7 7 14a7 7 0 0 1-14 0c0-3 2-5 4-7 0 3 3 2 3-7z"/><circle cx="23" cy="6" r="1.3"/></symbol>
+<symbol id="i-onnx" viewBox="0 0 32 32"><circle cx="12" cy="16" r="7"/><circle cx="20" cy="16" r="7"/></symbol>
+<symbol id="i-eval" viewBox="0 0 32 32"><path d="M5 4v23h23M8 24C11 8 17 7 27 7"/></symbol>
+<symbol id="i-graph" viewBox="0 0 32 32"><circle cx="6" cy="16" r="2.5"/><circle cx="16" cy="6" r="2.5"/><circle cx="16" cy="26" r="2.5"/><circle cx="26" cy="16" r="2.5"/><path d="M8 15l6-7M8 17l6 7M18 8l6 6M18 24l6-6"/></symbol>
+<symbol id="i-n8n" viewBox="0 0 32 32"><circle cx="5" cy="22" r="2.5"/><circle cx="13" cy="10" r="2.5"/><circle cx="21" cy="22" r="2.5"/><circle cx="28" cy="10" r="2.5"/><path d="M6.5 20l5-8M15 12l5 8M23 20l4-8"/></symbol>
+<symbol id="i-flow" viewBox="0 0 32 32"><path d="M6 14a10 10 0 0 1 18-4M24 4v6h-6M26 18a10 10 0 0 1-18 4M8 28v-6h6"/></symbol>
+<symbol id="i-junit" viewBox="0 0 32 32"><path d="M12 4h8M13 4v8l-7 13a2 2 0 0 0 2 3h16a2 2 0 0 0 2-3l-7-13V4M10 20h12"/></symbol>
+<symbol id="i-pytest" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M10 16l4 4 8-8"/></symbol>
+<symbol id="i-git" viewBox="0 0 32 32"><circle cx="10" cy="6" r="3"/><circle cx="10" cy="26" r="3"/><circle cx="22" cy="12" r="3"/><path d="M10 9v14M22 15c0 6-12 3-12 8"/></symbol>
+<symbol id="i-maven" viewBox="0 0 32 32"><path d="M26 5c-9 0-16 6-18 14l-3 8 8-3c8-2 12-9 13-19zM8 24L22 10M12 20h6"/></symbol>
+<symbol id="i-ij" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><text x="9" y="17" font-size="9" font-family="monospace" fill="currentColor" stroke="none">IJ</text><path d="M9 23h8"/></symbol>
+<symbol id="i-pm" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M11 21l10-10M14 11h7v7"/></symbol>
+<symbol id="i-k6" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="3"/><text x="16" y="21" text-anchor="middle" font-size="11" font-family="monospace" fill="currentColor" stroke="none">k6</text></symbol>
+<symbol id="i-js" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><text x="16" y="21" text-anchor="middle" font-size="11" font-family="monospace" fill="currentColor" stroke="none">JS</text></symbol>
+<symbol id="i-jdbc" viewBox="0 0 32 32"><path d="M11 4v7M21 4v7M8 11h16v5a8 8 0 0 1-16 0zM16 24v4"/></symbol>
+<symbol id="i-flyway" viewBox="0 0 32 32"><path d="M4 9h20M18 4l6 5-6 5M28 23H8M14 18l-6 5 6 5"/></symbol>
+<symbol id="i-mysql" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><text x="16" y="21" text-anchor="middle" font-size="11" font-family="monospace" fill="currentColor" stroke="none">My</text></symbol>
+<symbol id="i-gha" viewBox="0 0 32 32"><circle cx="8" cy="16" r="3"/><circle cx="24" cy="8" r="3"/><circle cx="24" cy="24" r="3"/><path d="M11 15l10-6M11 17l10 6"/></symbol>
+<symbol id="i-mock" viewBox="0 0 32 32"><circle cx="16" cy="11" r="6"/><path d="M5 28c0-7 5-10 11-10s11 3 11 10" stroke-dasharray="2 3"/></symbol>
+</defs></svg>
 
-<main>
-<section class="s"><div class="ht"></div><div class="wrap">
-<div class="hero">
+<header id="hd"><a id="bk" href="#groups" aria-label="Back to projects"><svg viewBox="0 0 32 32"><path d="M26 16H6M14 8l-8 8 8 8"/></svg></a><a class="wm" href="#top">Santhosh Sharma</a><button id="mn" aria-label="Open index" aria-expanded="false"><i></i><i></i><i></i></button></header>
+<nav id="ix" aria-label="Index"><a href="#about">About me</a><a href="#projects">My projects</a><a href="#network">Public network</a><a href="#skills">My skills</a><a href="#achievements">My achievements</a><a href="#contact">Contact</a></nav>
+
+<div id="home">
+<section class="hero gr"><div class="hw">
 <div>
-<div class="ver">Backend developer · Hyderabad</div>
-<h1>Santhosh<br>Sharma<i>.</i></h1>
-<p class="lede">I find problems worth solving, then I build.</p>
-<p>Open to internships and entry-level roles where I can write reliable code and learn from experienced engineers.</p>
-<div class="cta"><a class="p" href="#projects">Read the work</a><a href="https://santhoshsharrma.me/Santhosh_Sharma%20Resume.pdf">Résumé</a><a href="https://github.com/santhoshsharrma">GitHub</a></div>
+<div class="k">Backend developer · Hyderabad</div>
+<h1>Santhosh<br>Sharma</h1>
+<p class="ld bd">I find problems worth solving, then I build.</p>
+<p class="sub">Open to internships and entry-level roles where I can write reliable code and learn from experienced engineers.</p>
+<div class="cta"><a class="b p" href="#projects">Read my work</a><a class="b" href="https://santhoshsharrma.me/Santhosh_Sharma%20Resume.pdf">Résumé</a><a class="b" href="https://github.com/santhoshsharrma">GitHub</a></div>
+<dl class="fx"><div><dt>Studying</dt><dd>B.Tech CSE (Data Science)</dd></div><div><dt>CGPA</dt><dd>8.17 / 10</dd></div><div><dt>Now building</dt><dd>Veritas</dd></div></dl>
 </div>
-<div class="w"><div class="t"><span>field.dither</span><span>move your pointer</span></div><div class="b"><canvas id="hf" width="96" height="64" aria-hidden="true"></canvas></div></div>
-</div>
-<div class="facts"><div><small>Studying</small>B.Tech CSE (Data Science)</div><div><small>CGPA</small>8.17 / 10</div><div><small>Now building</small>Veritas</div><div><small>Learning</small>Kafka, AWS, DSA</div></div>
+<canvas class="or" id="orb" width="120" height="140" aria-label="A dithered thermal sphere that follows your pointer"></canvas>
 </div></section>
+<div class="rb"></div>
 
-<section class="s" id="about" style="--bg:var(--ab)"><div class="ht l"></div><div class="wrap">
-<span class="chip">01 · About me</span>
-<h2 style="max-width:24ch">I got more interested in the systems that move and serve data than in the data itself.</h2>
+<section class="ab no gr" id="about"><div class="abw">
+<div><h2 class="sh bd">About me</h2><div class="lead">I got more interested in the systems that move and serve data than in the data itself.</div></div>
+<div class="rv">
 <p>I started in Computer Science with a Data Science specialization, with a lot of statistics and analysis along the way.</p>
 <p>I chose Data Science because I was interested in how data can be used to solve important problems. Over time I became equally curious about the infrastructure behind those applications: how systems process data, manage databases, and work together.</p>
-<p><b>I learn by building.</b> I follow engineering talks and podcasts from people building products at scale, especially around backend systems, architecture and the decisions behind them. Then I re-create the ideas myself, like writing a crawler without a framework to understand concurrency properly.</p>
+<p><b>I learn by building.</b> I follow engineering articles and podcasts from people building products at scale, especially around backend systems, architecture and the decisions behind them. Then I re-create the ideas myself, like writing a crawler without a framework to understand concurrency properly.</p>
 <p><b>What I’m looking for:</b> Internships and entry-level roles where I can contribute to real projects, write reliable code, and learn from experienced engineers.</p>
-</div></section>
+</div></div></section>
 
-<section class="s" id="projects" style="--bg:var(--xp)"><div class="ht l"></div><div class="wrap">
-<span class="chip">02 · Gamification backend</span>
-<h3>XP Engine: leaderboards that stay fast at a million users.</h3>
-<div class="two">
-<div>
-<h4>The problem</h4><p>Looking up a player’s rank took 31.18 ms at the median in PostgreSQL across 1M+ users. A leaderboard needs that near-instant without risking XP and streak correctness.</p>
-<h4>The approach</h4><p>PostgreSQL is the source of truth. Redis serves ranks as a cache that can be rebuilt at any time. Events are idempotent under concurrency: Redis SET NX, unique constraints, transactions and row-level locking.</p>
-<h4>The outcome</h4><p>Redis answered at 1.54 ms p50. The API sustained ~918 req/s over 110K+ requests with 50 virtual users and 0% HTTP failures. 50 parallel retries and crash-recovery tests held.</p>
-<div class="stack">Java 21 · Spring Boot · PostgreSQL · Redis · Docker · JDBC · JUnit 5</div>
-<a href="https://github.com/santhoshsharrma/xp-engine">Source code ↗</a>
-</div>
-<div style="display:grid;gap:26px">
-<div class="w"><div class="t"><span>Rank lookup, ms</span><span>1M+ users</span></div><div class="b bars" id="b1">
-<div class="r"><span><span class="chip">PostgreSQL</span> p50</span><div class="t"><i data-w="77.9"></i></div><span class="n">31.18</span></div>
-<div class="r f"><span><span class="chip r">Redis</span> p50</span><div class="t"><i data-w="3.9"></i></div><span class="n">1.54</span></div>
-<div class="r"><span><span class="chip">PostgreSQL</span> p99</span><div class="t"><i data-w="95.6"></i></div><span class="n">38.24</span></div>
-<div class="r f"><span><span class="chip r">Redis</span> p99</span><div class="t"><i data-w="5.6"></i></div><span class="n">2.25</span></div>
-<dl class="k"><div><dt>Speed-up at p50</dt><dd>20.3×</dd></div><div><dt>p95 latency under load</dt><dd>57.6 ms</dd></div></dl>
-</div></div>
-<div class="w"><div class="t"><span>rank.lookup</span><span>1,000,000 simulated users</span></div><div class="b">
-<canvas id="cv" width="120" height="56" aria-label="Dithered chart of XP against rank"></canvas>
-<div class="ctl"><label for="xp">XP</label><input id="xp" type="range" min="0" max="1000" value="720"></div>
-<pre class="out" id="out"></pre>
-<p class="note">Runs in your browser: a sorted array plus binary search, the idea behind a Redis sorted set. An illustration, not my benchmark.</p>
-</div></div>
-</div></div>
-<div class="w path">
-<div><b>1 · CLAIM</b>Redis SET NX idem:{user}:{event}, 24 h. Key exists: return duplicate:true, award nothing.</div>
-<div><b>2 · COMMIT</b>BEGIN, lock user row FOR UPDATE, INSERT event ON CONFLICT DO NOTHING, UPDATE xp and streak, COMMIT.</div>
-<div><b>3 · UPDATE VIEW</b>Redis ZADD to the leaderboard. A failure here never fails the request.</div>
-<div><b>4 · RANK</b>ZREVRANK gives the 1-based rank, or null if Redis is down. Postgres stays correct.</div>
-</div>
-</div></section>
+<section class="pjs gr" id="projects"><div class="pjh"><h2 class="sh bd" style="margin:0">Projects</h2></div>
+<div class="stk">
+<article class="card c1" style="--i:0"><div class="ci"><figure class="fg"><canvas id="a1" width="110" height="138"></canvas><figcaption class="k">Plate I</figcaption></figure>
+<div><div class="k">Gamification backend</div><h3 class="bd">XP Engine: leaderboards that stay fast at a million users.</h3>
+<h5>The problem</h5><p>Looking up a player’s rank took 31.18 ms at the median in PostgreSQL across 1M+ users. A leaderboard needs that near-instant without risking XP and streak correctness.</p>
+<h5>The approach</h5><p>PostgreSQL is the source of truth. Redis serves ranks as a cache that can be rebuilt at any time. Events are idempotent under concurrency: Redis SET NX, unique constraints, transactions and row-level locking.</p>
+<h5>The outcome</h5><p>Redis answered at 1.54 ms p50. The API sustained ~918 req/s over 110K+ requests with 50 virtual users and 0% HTTP failures. 50 parallel retries and crash-recovery tests held.</p>
+<div class="nums"><div><b>31.18 → 1.54 ms</b><span>Rank lookup, p50</span></div><div><b>20.3×</b><span>Speed-up at p50</span></div><div><b>57.6 ms</b><span>p95 latency under load</span></div></div>
+<div class="st">Java 21 · Spring Boot · PostgreSQL · Redis · Docker · JDBC · JUnit 5</div><a class="lnk" href="#xp-engine">Read the write-up →</a><a class="lnk" href="https://github.com/santhoshsharrma/xp-engine">Source code ↗</a></div></div></article>
 
-<section class="s" style="--bg:var(--ve)"><div class="ht"></div><div class="wrap">
-<span class="chip">In development · Trust and safety</span>
-<h3>Veritas: an AI-content detector that tells you when it can’t be trusted.</h3>
-<div class="two">
-<div>
-<h4>The problem</h4><p>Single-model detectors learn the artifacts of the generators they trained on. I measured it: a 98.4%-accurate detector fell to chance on a generator it had never seen.</p>
-<h4>The approach</h4><p>Treat the CNN as one signal among several, feeding one explainable report.</p>
-<h4>Done carefully</h4><p>Matched 32×32 JPEG preprocessing removes the real-JPEG vs fake-PNG shortcut. The test split is evaluated once. A control experiment separates dataset shift from generator shift. GPU starvation fixed, epochs down to about three minutes. ONNX matches PyTorch within 0.000005.</p>
-<p class="lim"><b>Limitations.</b> One generator, 32×32. Unreliable on modern or unseen generators. The 12.4% false-positive rate on GenImage is inflated by downscaling. Research project, not a moderation system.</p>
-<div class="stack">PyTorch · ONNX Runtime · FastAPI · LangGraph · pgvector · Docker Compose · GitHub Actions · pytest</div>
-<a href="https://github.com/santhoshsharrma">GitHub ↗</a>
-</div>
-<div style="display:grid;gap:26px">
-<div class="w"><div class="t"><span>AUC by generator</span><span>red line = 0.5, chance</span></div><div class="b bars auc" id="b2">
-<div class="r"><span><span class="chip">CIFAKE</span> same source</span><div class="t"><i data-w="99.8"></i></div><span class="n">0.998</span></div>
-<div class="r"><span><span class="chip">GenImage</span> SD</span><div class="t"><i data-w="85.4"></i></div><span class="n">0.854</span></div>
-<div class="r"><span><span class="chip">GenImage</span> Midjourney</span><div class="t"><i data-w="60"></i></div><span class="n">0.600</span></div>
-<div class="r f"><span><span class="chip r">GenImage</span> BigGAN</span><div class="t"><i data-w="51"></i></div><span class="n">0.510</span></div>
-</div></div>
-<div class="w"><div class="t"><span>pipeline</span><span>built · next · planned</span></div><div class="b"><pre>image ─ 32×32 JPEG q75 ─ EfficientNet-B0 ONNX [built] ─┐
-text  ─ burstiness statistics ──────────────── [built] ─┼─ LangGraph agent [skeleton] ─ report
-fingerprints ─ pgvector cache ─────────────── [planned] ─┘   served by FastAPI [next]</pre></div></div>
-</div></div></div></section>
+<article class="card c2" style="--i:1"><div class="ci"><figure class="fg"><canvas id="a2" width="110" height="138"></canvas><figcaption class="k">Plate II</figcaption></figure>
+<div><div class="k">In development · Trust and safety</div><h3 class="bd">Veritas: an AI-content detector that tells you when it can’t be trusted.</h3>
+<h5>The problem</h5><p>Single-model detectors learn the artifacts of the generators they trained on. I measured it: a 98.4%-accurate detector fell to chance on a generator it had never seen.</p>
+<h5>The approach</h5><p>Treat the CNN as one signal among several, feeding one explainable report.</p>
+<h5>Done carefully</h5><p>Matched 32×32 JPEG preprocessing removes the real-JPEG vs fake-PNG shortcut. The test split is evaluated once. A control experiment separates dataset shift from generator shift. GPU starvation fixed, epochs down to about three minutes. ONNX matches PyTorch within 0.000005.</p>
+<h5>Limitations</h5><p>One generator, 32×32. Unreliable on modern or unseen generators. The 12.4% false-positive rate on GenImage is inflated by downscaling. Research project, not a moderation system.</p>
+<div class="nums"><div><b>0.998</b><span>AUC · CIFAKE same source</span></div><div><b>0.510</b><span>AUC · GenImage BigGAN (0.5 = chance)</span></div></div>
+<div class="st">PyTorch · ONNX Runtime · FastAPI · LangGraph · pgvector · Docker Compose · GitHub Actions · pytest</div><a class="lnk" href="#veritas-detection-engine">Read the write-up →</a><a class="lnk" href="https://github.com/santhoshsharrma/veritas-detection-engine">GitHub ↗</a></div></div></article>
 
-<section class="s" style="--bg:var(--li)"><div class="wrap">
-<span class="chip">Open source · MIT</span>
-<h3>LinkedIn 500 Tracker: a networking CRM that never leaves your browser.</h3>
-<div class="two">
-<div>
+<article class="card c3" style="--i:2"><div class="ci"><figure class="fg"><canvas id="a3" width="110" height="138"></canvas><figcaption class="k">Plate III</figcaption></figure>
+<div><div class="k">Open source · MIT</div><h3 class="bd">LinkedIn 500 Tracker: a networking CRM that never leaves your browser.</h3>
 <p>Most referrals come from relationships, but spreadsheets get abandoned. This is a pipeline from Sent to Referral stage with a suggested next action and one-click message per contact, a daily queue and per-category accept rates. One static file of vanilla JavaScript, data in localStorage. It never scrapes or automates LinkedIn.</p>
-<p><a href="https://santhoshsharrma.me/linkedin-networking-engine/">Live demo ↗</a> · <a href="https://github.com/santhoshsharrma/linkedin-networking-engine">Source ↗</a></p>
+<div class="nums"><div><b>500</b><span>Default connection goal</span></div><div><b>15</b><span>Daily request target</span></div><div><b>6</b><span>People categories</span></div><div><b>None</b><span>Accounts · tracking · build step</span></div></div>
+<a class="lnk" href="https://santhoshsharrma.me/linkedin-networking-engine/">Live demo ↗</a><a class="lnk" href="https://github.com/santhoshsharrma/linkedin-networking-engine">Source ↗</a></div></div></article>
+</div></section>
+
+<section class="sec gr" id="groups" style="background:#f7f3e8"><div class="sw"><h2 class="sh bd">Selected Work</h2><div class="gp" id="gp"></div></div></section>
+<section class="sec gr" id="network"><div class="sw"><h2 class="sh bd">Public network</h2>
+<div class="nw rv"><div class="k">Publication</div><div><h4>Startup Financial Funding Trends and Investment Insights</h4><p>Co-author, International Journal of Data Science and IoT Management System, Vol. 5 No. 3.</p><a class="lnk" href="https://ijdim.com/journal/index.php/ijdim/article/view/1412">Read ↗</a></div></div>
+<div class="nw rv"><div class="k">Kaggle notebook</div><div><h4>Titanic: Who Survived and Why</h4><a class="lnk" href="https://www.kaggle.com/code/theodorossantos/titanic-who-survived-and-why">Read ↗</a></div></div>
+<div class="nw rv"><div class="k">AWS Builder Center article</div><div><h4>Hosting a Static Website on AWS with S3 and CloudFront (Without Breaking the Bank)</h4><a class="lnk" href="https://builder.aws.com/content/3KaTjkYGSofPpb2YpXD0ve2PKuy/hosting-a-static-website-on-aws-with-s3-and-cloudfront-without-breaking-the-bank">Read ↗</a></div></div>
+</div></section>
+<section class="sec no gr" id="skills"><div class="sw"><h2 class="sh bd">Skills</h2><div id="sk"></div>
+<p class="k" style="margin-top:26px">Learning now: AWS, Agentic AI workflows.</p></div></section>
+
+
+<section class="sec no gr" id="achievements"><div class="sw"><h2 class="sh bd">Achievements</h2>
+<div class="ac rv"><time>Aug 2026</time><div><h4>2nd place, Best Project Award</h4><p>Academic project showcase. Led a 3-member team among about 40 teams (120 participants). Startup funding dashboard on Vercel: 507 raw records cleaned to 500 validated deals, 59 data-quality issues logged.</p></div></div>
+<div class="ac rv"><time>Aug 2025</time><div><h4>Health Initiative Coordinator</h4><p>Co-led a 3-day campus drive with 7 volunteers: 300+ blood donations, 800+ attendees screened.</p></div></div>
+</div></section>
+<div class="rb"></div>
+
+<section class="fin gr" id="contact"><h2 class="sh bd">Contact</h2><div class="big">Let’s talk.</div>
+<p style="max-width:40ch;font-size:19px">Open to internships and full-time roles. Hyderabad, India.</p>
+<div class="lk"><a href="mailto:santhoshsharmapaturi@gmail.com">santhoshsharmapaturi@gmail.com</a><a href="https://www.linkedin.com/in/santhoshsharma">LinkedIn</a><a href="https://github.com/santhoshsharrma">GitHub</a><a href="https://santhoshsharrma.me/Santhosh_Sharma%20Resume.pdf">Résumé</a></div>
+<div class="fo k"><span>© Santhosh Sharma</span><a href="#top">GO BACK TO TOP ↑</a></div></section>
+
 </div>
-<div class="w"><div class="t"><span>tracker.config</span><span>no backend</span></div><div class="b"><dl class="k" style="margin:0"><div><dt>Default connection goal</dt><dd>500</dd></div><div><dt>Daily request target</dt><dd>15</dd></div><div><dt>People categories</dt><dd>6</dd></div><div><dt>Accounts · tracking · build step</dt><dd>none</dd></div></dl></div></div>
-</div></div></section>
+<div id="pick" hidden><button id="pkx" aria-label="Close">×</button><div id="pkc" data-lenis-prevent></div></div>
+<div id="pj" hidden><div class="pg gr"><div class="pw"><div id="pgc"></div></div></div></div>
 
-<section class="s" id="skills" style="--bg:var(--sk)"><div class="ht l"></div><div class="wrap">
-<span class="chip">03 · Skills</span>
-<h2>Where I actually used each one.</h2>
-<div class="w"><div class="t"><span>skills</span><span>what I work with</span></div><div class="b cat">
-<div><small>Languages</small>Java, Python, SQL</div>
-<div><small>Backend</small>Spring Boot, REST APIs, FastAPI</div>
-<div><small>Databases and caching</small>PostgreSQL, Redis</div>
-<div><small>Machine learning</small>PyTorch, ONNX Runtime, Model Evaluation</div>
-<div><small>AI and automation</small>Python, FastAPI, n8n, LangGraph, AI workflow automation</div>
-<div><small>Testing and tools</small>JUnit 5, pytest, Git, Maven, IntelliJ IDEA, Postman, k6, Docker</div>
-</div></div>
-<div class="w" style="margin-top:30px"><div class="t"><span>skills × projects</span><span>● used in that project</span></div><div class="b" style="overflow-x:auto"><table>
-<tr><th>Skill</th><th>XP Engine</th><th>Veritas</th><th>Tracker</th></tr>
-<tr><td>Java · Spring Boot · JDBC</td><td class="y">●</td><td class="n">·</td><td class="n">·</td></tr>
-<tr><td>Python · FastAPI</td><td class="n">·</td><td class="y">●</td><td class="n">·</td></tr>
-<tr><td>PostgreSQL · SQL</td><td class="y">●</td><td class="y">●</td><td class="n">·</td></tr>
-<tr><td>Redis</td><td class="y">●</td><td class="n">·</td><td class="n">·</td></tr>
-<tr><td>PyTorch · ONNX Runtime</td><td class="n">·</td><td class="y">●</td><td class="n">·</td></tr>
-<tr><td>JavaScript (vanilla)</td><td class="n">·</td><td class="n">·</td><td class="y">●</td></tr>
-<tr><td>JUnit 5 · pytest</td><td class="y">●</td><td class="y">●</td><td class="n">·</td></tr>
-<tr><td>Docker</td><td class="y">●</td><td class="y">●</td><td class="n">·</td></tr>
-<tr><td>k6 load testing</td><td class="y">●</td><td class="n">·</td><td class="n">·</td></tr>
-</table></div></div>
-<p class="note">Learning now: Kafka basics, AWS, DSA.</p>
-</div></section>
-
-<section class="s" id="education" style="--bg:var(--ed)"><div class="wrap">
-<span class="chip">04 · Education</span>
-<h2>B.Tech, Data Science, 2027.</h2>
-<div class="two">
-<div>
-<h4>2023 – 2027</h4><p><b>Siddhartha Institute of Technology and Sciences.</b> B.Tech, Computer Science and Engineering (Data Science).</p>
-<p>Coursework: Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks, AI, Machine Learning, Software Engineering.</p>
-<h4>Earlier</h4><p>Narayana Junior College, Intermediate MPC (2021–23). S.A.V. High School, SSC (2015–2021).</p>
-</div>
-<div class="w"><div class="t"><span>scores</span></div><div class="b bars">
-<div class="r"><span>B.Tech CGPA</span><div class="t"><i data-w="81.7"></i></div><span class="n">8.17</span></div>
-<div class="r"><span>Intermediate</span><div class="t"><i data-w="90.1"></i></div><span class="n">90.1%</span></div>
-<div class="r"><span>SSC</span><div class="t"><i data-w="97"></i></div><span class="n">9.7</span></div>
-</div></div>
-</div></div></section>
-
-<section class="s" id="achievements" style="--bg:var(--ac)"><div class="ht"></div><div class="wrap">
-<span class="chip">05 · Achievements</span>
-<h2>Papers, awards and certifications.</h2>
-<div class="rec"><time>Sep 2026</time><div><b>Startup Financial Funding Trends and Investment Insights</b><p>Co-author, International Journal of Data Science and IoT Management System, Vol. 5 No. 3. <a href="https://ijdim.com/journal/index.php/ijdim/article/view/1412">Read ↗</a></p></div></div>
-<div class="rec"><time>Aug 2026</time><div><b>2nd place, Best Project Award</b><p>SITS Campus Training Program. Led a 3-member team among about 40 teams (120 participants). Startup funding dashboard on Vercel: 507 raw records cleaned to 500 validated deals, 59 data-quality issues logged.</p></div></div>
-<div class="rec"><time>Jul 2026</time><div><b>AI Fluency for Students</b><p>Anthropic certification.</p></div></div>
-<div class="rec"><time>Jun 2026</time><div><b>Problem Solving</b><p>HackerRank certification.</p></div></div>
-<div class="rec"><time>Aug 2025</time><div><b>Health Initiative Coordinator</b><p>Co-led a 3-day campus drive with 7 volunteers: 300+ blood donations, 800+ attendees screened.</p></div></div>
-<div class="rec"><time>Jul 2025</time><div><b>The Smart Property Risk Detection</b><p>First author, IRJMETS. Led a team of four on flood and land-risk detection for Telangana. <a href="https://www.irjmets.com/paperdetail.php?paperId=fc3ccec3a0152477f42d0a9dba0bcbed">Read ↗</a></p></div></div>
-</div></section>
-
-<section class="s dark" id="contact"><div class="ht"></div><div class="wrap">
-<div class="big">Let’s talk.</div>
-<p>Open to internships and full-time roles. Hyderabad, India.</p>
-<p><a href="mailto:santhoshsharmapaturi@gmail.com">santhoshsharmapaturi@gmail.com</a><br><a href="https://www.linkedin.com/in/santhoshsharma">LinkedIn</a> · <a href="https://github.com/santhoshsharrma">GitHub</a> · <a href="https://santhoshsharrma.me/Santhosh_Sharma%20Resume.pdf">Résumé</a></p>
-<footer><span>© 2026 Santhosh Sharma</span><a href="#top">Back to top ↑</a></footer>
-</div></section>
-</main>
-
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 (function(){
-var root=document.documentElement,B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
-try{var sv=localStorage.getItem("th");if(sv)root.setAttribute("data-theme",sv)}catch(e){}
-var mn=document.getElementById("mn"),menu=document.getElementById("menu");
-function tog(o){menu.hidden=!o;mn.setAttribute("aria-expanded",o)}
-mn.onclick=function(e){e.stopPropagation();tog(menu.hidden)};
-menu.onclick=function(e){e.stopPropagation();if(e.target.closest("a"))tog(false)};
-document.onclick=function(){tog(false)};document.onkeydown=function(e){if(e.key==="Escape")tog(false)};
-document.getElementById("th").onclick=function(){var d=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme: dark)").matches;var n=d?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("th",n)}catch(e){}draw();field()};
-var clk=document.getElementById("clk");
-function tick(){try{clk.textContent="Hyderabad · "+new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Kolkata",hour12:false,hour:"2-digit",minute:"2-digit"})+" IST"}catch(e){}}tick();setInterval(tick,20000);
-function colors(c){var s=getComputedStyle(document.body);return{ink:s.color,card:getComputedStyle(c).backgroundColor,red:s.getPropertyValue("--red").trim()}}
-/* hero dither field */
-var hf=document.getElementById("hf"),hx=hf.getContext("2d"),T=0,mx=.7,my=.4,rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-hf.addEventListener("pointermove",function(e){var r=hf.getBoundingClientRect();mx=(e.clientX-r.left)/r.width;my=(e.clientY-r.top)/r.height});
-function field(){var c=colors(hf),W=hf.width,H=hf.height;hx.fillStyle=c.card;hx.fillRect(0,0,W,H);hx.fillStyle=c.ink;
- for(var y=0;y<H;y++)for(var x=0;x<W;x++){var v=(Math.sin(x*.16+T)+Math.sin(y*.21-T*.7)+Math.sin((x+y)*.09+T*.5))/6+.5,dx=x/W-mx,dy=y/H-my;v+=.55*Math.exp(-(dx*dx+dy*dy)*30);
- if(B[(y&3)*4+(x&3)]/16<v-.15)hx.fillRect(x,y,1,1)}}
-function loop(){T+=.03;field();if(!rm)requestAnimationFrame(loop)}
-loop();
-/* 1M simulated XP, sorted */
-var N=1e6,A=new Float64Array(N);for(var i=0;i<N;i++){A[i]=Math.floor(1e9*Math.pow(Math.random(),3))}A.sort();
-function above(v){var lo=0,hi=N;while(lo<hi){var m=(lo+hi)>>1;if(A[m]>v)hi=m;else lo=m+1}return N-lo}
-var cv=document.getElementById("cv"),cx=cv.getContext("2d"),W=cv.width,H=cv.height,sl=document.getElementById("xp"),out=document.getElementById("out"),cur=[];
-for(var x=0;x<W;x++)cur.push(Math.round((H-1)*(1-A[Math.min(N-1,Math.floor(x/W*N))]/1e9)));
-function draw(){var c=colors(cv),v=Math.floor(1e9*Math.pow(sl.value/1000,3)),r=above(v)+1,t0=performance.now();for(var j=0;j<2000;j++)above(v+j);var dt=(performance.now()-t0)/2000;
- cx.fillStyle=c.card;cx.fillRect(0,0,W,H);cx.fillStyle=c.ink;
- for(var x=0;x<W;x++)for(var y=cur[x];y<H;y++){var q=.2+.8*(y-cur[x])/Math.max(1,H-cur[x]);if(B[(y&3)*4+(x&3)]/16<q*.9)cx.fillRect(x,y,1,1)}
- var px=Math.min(W-1,Math.round((1-r/N)*W)),py=cur[px];cx.fillStyle=c.red;cx.fillRect(px,0,1,H);cx.fillRect(Math.max(0,px-2),Math.max(0,py-2),5,5);
- out.textContent="xp      "+v.toLocaleString("en-IN")+"\nrank    "+r.toLocaleString("en-IN")+" of 1,000,000\nlookup  "+dt.toFixed(4)+" ms avg of 2,000"}
-sl.oninput=draw;draw();
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll("i[data-w]").forEach(function(i){i.style.transition="width .9s cubic-bezier(.2,.7,.2,1)";i.style.width=i.dataset.w+"%"});io.unobserve(e.target)}})},{threshold:.3});
-document.querySelectorAll(".bars").forEach(function(b){io.observe(b)});
+var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5],
+PT=[[14,14,20],[74,33,112],[194,50,31],[255,138,31],[255,233,168]],IV=[239,233,219],
+cl=function(v,a,b){return v<a?a:v>b?b:v},sm=function(t){t=cl(t,0,1);return t*t*(3-2*t)},
+hs=function(x,y,s){var h=Math.sin(x*127.1+y*311.7+s*74.7)*43758.5453;return h-Math.floor(h)};
+function put(d,i,v,x,y){var t=cl(v,0,1)*4,k=t|0,c=k>=4?PT[4]:PT[(t-k)>B[(y&3)*4+(x&3)]/16?k+1:k];d[i]=c[0];d[i+1]=c[1];d[i+2]=c[2];d[i+3]=255}
+function mk(id,W,H){var c=document.getElementById(id),x=c.getContext("2d");return{c:c,x:x,im:x.createImageData(W,H),W:W,H:H}}
+/* hero: a thermal sphere lit by the pointer, champagne bubbles rising */
+var O=mk("orb",120,140),lx=-.45,ly=-.55,tx=lx,ty=ly,bu=[];
+for(var i=0;i<16;i++)bu.push({x:Math.random()*120,y:Math.random()*140,r:1.5+Math.random()*3,s:.08+Math.random()*.22,p:Math.random()*6});
+addEventListener("pointermove",function(e){var r=O.c.getBoundingClientRect();tx=cl((e.clientX-r.left-r.width/2)/innerWidth*2.6,-1,1);ty=cl((e.clientY-r.top-r.height/2)/innerHeight*2.6,-1,1)});
+function orb(t){var d=O.im.data;lx+=(tx-lx)*.06;ly+=(ty-ly)*.06;var q=Math.hypot(lx,ly,.8),Lx=lx/q,Ly=ly/q,Lz=.8/q;
+ for(var y=0;y<140;y++)for(var x=0;x<120;x++){var i=(y*120+x)*4,dx=(x-60)/44,dy=(y-58)/44,r2=dx*dx+dy*dy,sh=Math.pow((x-60)/40,2)+Math.pow((y-116)/6,2);
+  if(r2<1){var z=Math.sqrt(1-r2);put(d,i,.08+.92*Math.pow(Math.max(0,dx*Lx+dy*Ly+z*Lz),.85),x,y)}
+  else if(sh<1&&B[(y&3)*4+(x&3)]/16<(1-sh)*.75){d[i]=40;d[i+1]=34;d[i+2]=24;d[i+3]=255}
+  else{d[i]=IV[0];d[i+1]=IV[1];d[i+2]=IV[2];d[i+3]=255}}
+ O.x.putImageData(O.im,0,0);O.x.strokeStyle="#a8864a";O.x.lineWidth=1;
+ bu.forEach(function(b){b.y-=b.s;if(b.y<-6){b.y=146;b.x=Math.random()*120}O.x.beginPath();O.x.arc(b.x+Math.sin(t*.001+b.p)*3,b.y,b.r,0,6.3);O.x.stroke()})}
+/* project plates */
+var A=[mk("a1",110,138),mk("a2",110,138),mk("a3",110,138)],vis=[0,0,0];
+var SC=[function(x,y,t){var L=Math.pow(1-y/138,3),n=x/110,v=n<L?.25+.75*L*(1-.35*n/Math.max(L,.01)):0,dy=y-(t*.03%138);if(y%3==2)v*=.55;return v+.8*Math.exp(-dy*dy/10)},
+function(x,y,t){var dd=Math.hypot((x/110-.5)*.8,y/138-.5),s=.5+.5*Math.cos(dd*30)*Math.exp(-dd*2.1),m=sm((x/110-.25)/.6);return(1-m)*s+m*(.1+.8*hs(x,y,Math.floor(t/130)))},
+function(x,y,t){var gx=x-5,gy=y-9;if(gx<0||gy<0||gx>=100||gy>=120||gx%4==3||gy%6==5)return 0;var id=((gy/6)|0)*25+((gx/4)|0),lit=Math.floor(500*sm((t%9000)/7000));return id<lit?.3+.7*Math.pow(1-(lit-id)/Math.max(lit,1),1.5):.07}];
+function art(i,t){var o=A[i],d=o.im.data;for(var y=0;y<138;y++)for(var x=0;x<110;x++)put(d,(y*110+x)*4,SC[i](x,y,t),x,y);o.x.putImageData(o.im,0,0)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){vis[+e.target.id.slice(1)-1]=e.isIntersecting?1:0})});A.forEach(function(o){io.observe(o.c)});
+/* stacking cards: the one underneath recedes as the next slides over it */
+var cards=[].slice.call(document.querySelectorAll(".card"));
+function stack(){cards.forEach(function(c,i){c.style.top=Math.min(74+i*16,innerHeight-c.offsetHeight-16)+"px";var s=getComputedStyle(c);if(s.position!=="sticky"||i>=cards.length-1){c.style.transform="";c.style.filter="";return}
+ var p=cl(1-(cards[i+1].getBoundingClientRect().top-parseFloat(s.top))/c.offsetHeight,0,1);c.style.transform="scale("+(1-.05*p)+")";c.style.filter="brightness("+(1-.45*p)+")"})}
+/* skills with icons (my own line drawings) and where they were used */
+var SK=[["Languages",[["Java","java"],["Python","py"],["SQL","sql"],["JavaScript","js"]]],["Backend",[["Spring Boot","spring"],["REST APIs","rest"],["JDBC","jdbc"],["Flyway","flyway"],["FastAPI","fast"]]],["Databases and caching",[["PostgreSQL","pg"],["MySQL","mysql"],["Redis","redis"]]],["Machine learning",[["PyTorch","torch"],["ONNX Runtime","onnx"],["Model Evaluation","eval"]]],["Testing and tools",[["JUnit 5","junit"],["Mockito","mock"],["pytest","pytest"],["Git","git"],["GitHub Actions","gha"],["Maven","maven"],["IntelliJ IDEA","ij"],["Postman","pm"],["k6","k6"],["Docker","dock"]]],["AI and automation",[["Python","py"],["FastAPI","fast"],["n8n","n8n"],["LangGraph","graph"],["AI workflow automation","flow"]]]];
+
+/* project groups: fanned thumbnails */
+var S2=[function(x,y){var L=Math.pow(1-y/76,3),v=x/60<L?.25+.75*L:0;return y%3==2?v*.55:v},
+function(x,y){var l=(y/15)|0;if(y%15>10)return 0;return hs(l,(x/6)|0,2)>.35?.3+.6*hs(l,(x/6)|0,5):.04},
+function(x,y){if(x%6==5||y%7==6||y>=70)return 0;var i=(x/6)|0,j=(y/7)|0;return i==j?1:(Math.cos((i-j)*.75)+1)/2*.8},
+function(x,y){var k=(x/5)|0;if(x%5==4)return 0;var h=.2+.75*Math.pow(k/11,1.4)+.12*hs(k,1,1),u=1-y/76;return u<h?.2+.8*u/h:0},
+function(x,y){var dd=Math.hypot((x/60-.5)*.8,y/76-.5),s=.5+.5*Math.cos(dd*30)*Math.exp(-dd*2.1),m=sm((x/60-.25)/.6);return(1-m)*s+m*(.1+.8*hs(x,y,4))},
+function(x,y){var m=x/60,d=y-(38+10*(1-m*.8)*Math.sin(x*.45)+(hs(x,0,9)-.5)*20*(1-m));return .9*Math.exp(-d*d/5)+.06},
+function(x,y){var r=(y/9)|0;if(y%9>3)return .03;return x/60<.3+.65*hs(r,2,7)?.35+.5*hs(r,(x/4)|0,3):.03}];
+var G=[["Core backend software",[["XP Engine","xp-engine",0],["Java Image Crawler","java-image-crawler",1]],0],["Data analysis and machine learning",[["Correlation Matrix Analyzer","correlation-matrix-analyzer",2],["Startup Funding Analysis","startup-funding-analysis",3],["Veritas Detection Engine","veritas-detection-engine",4]],2],["AI",[["Spoken Words Refined","spoken-words-refined",6]],0]];
+document.getElementById("gp").innerHTML=G.map(function(g,gi){var n=g[1].length,fr=g[2],bk=n==3?[[-58,-9,26],[58,9,26]]:[[-32,-8,24]],fp=n==3?[0,0,8]:n==2?[24,4,8]:[0,0,14],b=0;return'<div class="g" data-g="'+gi+'"><div class="fan go" title="Choose a project">'+g[1].map(function(p,i){var t=i==fr?fp:bk[b++];return'<div class="th" style="--x:'+t[0]+'%;--r:'+t[1]+'deg;--y:'+t[2]+'px;z-index:'+(i==fr?3:1)+'"><canvas width="60" height="76" data-s="'+p[2]+'"></canvas><span>'+p[0]+'</span></div>'}).join("")+'</div><h3 class="gt bd go">'+g[0]+'</h3><ul class="gl">'+g[1].map(function(p){return'<li><a href="#'+p[1]+'">'+p[0]+' ↗</a></li>'}).join("")+'</ul></div>'}).join("");
+
+
+document.querySelectorAll(".th canvas").forEach(function(c){var x=c.getContext("2d"),im=x.createImageData(60,76),f=S2[+c.dataset.s];for(var y=0;y<76;y++)for(var q=0;q<60;q++)put(im.data,(y*60+q)*4,f(q,y),q,y);x.putImageData(im,0,0)});
+document.getElementById("sk").innerHTML=SK.map(function(c){return'<div class="sr rv"><div class="k">'+c[0]+'</div><div class="sg">'+c[1].map(function(s){return'<div class="sk"><svg class="ic"><use href="#i-'+s[1]+'"/></svg><span>'+s[0]+'</span></div>'}).join("")+'</div></div>'}).join("");
+/* reveal, index, smooth scroll */
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){rv.observe(e)});
+var mn=document.getElementById("mn"),ix=document.getElementById("ix");
+function tog(o){ix.classList.toggle("o",o);mn.setAttribute("aria-expanded",o)}
+mn.onclick=function(){tog(!ix.classList.contains("o"))};document.onkeydown=function(e){if(e.key==="Escape")tog(false)};
+var L=null;if(window.Lenis&&!rm)L=new Lenis({lerp:.09});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){tog(false);var id=a.getAttribute("href").slice(1);if(PJ[id]||home.hidden)return;var el=document.querySelector("#"+id);if(el&&L){e.preventDefault();L.scrollTo(el)}})});
+/* ---- project write-ups, routed by #slug ---- */
+var PJ={
+"xp-engine":{area:"Gamification backend",title:"XP Engine",scene:0,
+lede:`Finish a lesson, get credited once. It sounds like the easiest rule in software, and it is a good test of whether a backend can be trusted.`,
+meta:[["Stack","Java 21, Spring Boot, PostgreSQL, Redis"]],
+nums:[["31.18 → 1.54 ms","Rank lookup, p50"],["20.3×","Speed-up at p50"],["~918 req/s","k6, 0% HTTP failures"]],
+sec:[
+["The statement",[`Finish one lesson, get credited once. That is the whole rule, and it is surprisingly hard to keep when real phones, real networks and a million other players are involved.`,`XP Engine is the backend behind that rule. It awards points for what a player does, keeps their daily streak alive, and tells them where they stand against everyone else.`]],
+["The real-world scenario",[`Picture a language-learning app. You finish a lesson on a train and tap “Done”, and the signal drops for a second. Your phone never hears back from the server, so it does the sensible thing and sends the message again. The server may have received both. As far as it can tell, you finished the lesson twice.`,`Meanwhile a million other people are climbing the same ladder. Every time you open the app you expect to see your rank straight away, and you expect it to be right.`]],
+["What happens when it fails",[`Three things can go wrong, and each hurts in a different way.`,`• <b>You get paid twice.</b> A retry turns into extra points. Scores drift upward, the leaderboard stops meaning anything, and honest players slide down for no reason.`,`• <b>You get paid nothing.</b> Two messages land at the same moment and one overwrites the other. Someone with a 200-day streak sees it reset to one. People quit apps over that.`,`• <b>The helper takes the product down.</b> The ranking lives in a fast side store. If it goes offline and the app depends on it, nobody can earn points, even though nothing is wrong with their data.`]],
+["Meet XP Engine",[`A phone sends an event: finished a lesson, passed a quiz, logged in today. It never says what the event is worth, because a client that can name its own reward can name any number. The server decides, records the event, updates the streak using the player’s own timezone, and replies with the new total, streak and rank.`,`Two stores share the work. PostgreSQL is the record of truth: if it says you have 80 points, you have 80 points. Redis keeps the ranking so “where am I?” comes back almost instantly, and it can be wiped and rebuilt from PostgreSQL at any time without losing a single point.`]],
+["What it teaches about backend work",[`I built this to practise ideas that show up in almost every serious backend.`,`• <b>Assume every request will arrive twice.</b> Networks lose replies, not just requests. A good endpoint gives the same answer the second time and changes nothing. Engineers call this idempotency.`,`• <b>Know which copy is the truth.</b> The database decides and the cache only makes things fast. If you can delete a store and rebuild it, losing it can never be a disaster.`,`• <b>When two things collide, make them take turns.</b> Simultaneous updates to one record need a rule about who goes first.`,`• <b>A helper going down should make you slower, not wrong.</b> Design the degraded mode on purpose instead of discovering it during an outage.`,`• <b>Never trust the client.</b> It can say what happened, never what it is worth.`,`• <b>Measure before you claim.</b> “Faster” means nothing without numbers from a real test.`,`Payments, bookings, inventory and orders run on the same ideas. XP Engine is a small, safe place to practise them.`]],
+["Under the hood",[`Now the technical part. Every award goes through four steps, in this order.`,`• <b>Claim.</b> <code>SET NX idem:{user}:{event}</code> with a 24-hour expiry. If the key exists, the API returns <code>duplicate: true</code> with a 200 and awards nothing.`,`• <b>Commit.</b> One PostgreSQL transaction: lock the user row with <code>FOR UPDATE</code>, insert the event with <code>ON CONFLICT DO NOTHING</code>, update total XP and streak, commit.`,`• <b>Update the view.</b> <code>ZADD</code> the new total into the Redis sorted set. A failure here never fails the request.`,`• <b>Rank.</b> <code>ZREVRANK</code> returns the 1-based rank, or null if Redis is unavailable.`,`The Redis claim is a fast first filter, but keys expire and caches get wiped, so the real guarantee is the <code>UNIQUE(user_id, event_id)</code> constraint in PostgreSQL. The row lock makes concurrent events for one user queue instead of overwrite each other. If the database write throws, the claim key is released so the client’s retry is not wrongly rejected.`,`A scheduled job rebuilds the leaderboard from PostgreSQL into a temporary key and swaps it in with <code>RENAME</code>, so readers never see a half-built board. Streaks follow the player’s timezone: same day keeps the streak, next day adds one, a missed day resets it to one. Events are worth 50 (lesson), 30 (quiz) and 10 (daily login).`,`@nums`,`• 50 parallel retries of one event produced exactly 1 award and 49 duplicates. 50 different events for one user in parallel added up to exactly 2,500 XP.`,`• Rank lookup across 1M+ users: Redis p50 1.54 ms against 31.18 ms in PostgreSQL, and p99 2.25 ms against 38.24 ms.`,`• k6 with up to 50 virtual users and 110K+ requests: about 918 req/s, 57.6 ms p95, 0% HTTP failures.`,`• With Redis stopped, XP is still awarded and rank comes back null. Rebuilding a 1M-user leaderboard from PostgreSQL takes about 8 seconds.`]],
+["Honest limits",[`Concurrency was verified on a single application instance with 50 threads, and the benchmark and load test ran on one laptop, so read the numbers as a comparison and not as production capacity. There is no authentication yet, the admin rebuild endpoint is open, and an unknown user returns a 500 instead of a 404. Redis breaks ties by member name, so tied players can rank differently there.`]]],
+read:[["Stripe","Designing robust and predictable APIs with idempotency","https://stripe.com/blog/idempotency","Networks are unreliable.","The idea behind my claim step: send a unique key with a request so that a retry can never become a second purchase."],
+["Amazon Builders’ Library","Making retries safe with idempotent APIs","https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/","no additional side effects","Why a caller-supplied request id beats guessing at duplicates, and why recording the id and making the change must succeed or fail together. That is the PostgreSQL transaction here."],
+["Airbnb Engineering","Avoiding Double Payments in a Distributed Payments System","https://medium.com/airbnb-engineering/avoiding-double-payments-in-a-distributed-payments-system-2981f6b070bb","","How a payments team turned idempotency into a shared framework so every service gets it right, and the trade-offs that came with it."],
+["Amazon Builders’ Library","Caching challenges and strategies","https://aws.amazon.com/builders-library/caching-challenges-and-strategies/","addicted to its cache","The warning behind my rule that Redis can disappear without taking awards with it."],
+["Redis documentation","Sorted sets","https://redis.io/docs/latest/develop/data-types/sorted-sets/","","How a sorted set keeps members ordered by score and answers rank queries, which is what <code>ZADD</code> and <code>ZREVRANK</code> rely on."],
+["PostgreSQL documentation","Explicit locking","https://www.postgresql.org/docs/current/explicit-locking.html","","Row-level locks and <code>FOR UPDATE</code>, the mechanism that makes concurrent events for one player take turns."],
+["PostgreSQL documentation","INSERT and ON CONFLICT","https://www.postgresql.org/docs/current/sql-insert.html","","How <code>DO NOTHING</code> lets a unique constraint be the final judge of a duplicate, even when two requests arrive together."],
+["Martin Kleppmann","Designing Data-Intensive Applications","https://dataintensive.net/","","The book that explains transactions, caches and derived data well enough to design a system like this on purpose."]],
+links:[["GitHub repo ↗","https://github.com/santhoshsharrma/xp-engine",1]]},
+
+"java-image-crawler":{area:"Core backend software",title:"Java Image Crawler",scene:1,
+lede:`Downloading one image is a one-liner. Downloading fifty, quickly and politely, is a concurrency problem in disguise.`,
+meta:[["Stack","Java 17, JSoup, HttpClient, Maven"]],
+nums:[["5","Threads in a fixed pool"],["17","Java version"]],
+sec:[
+["The statement",[`Give the crawler a web page and it finds every image on it and saves them all to your machine. The interesting part is how it downloads them.`,`I wrote it without a framework on purpose. I wanted to feel how concurrency works before letting a library hide it from me.`]],
+["The real-world scenario",[`Anyone who collects things from the web meets this sooner or later: a researcher building an image dataset, a designer gathering references, a shop tracking competitor product photos. A page lists dozens of images and each one has to be fetched from a server that may be far away. Most of the time is not spent working. It is spent waiting for the network to answer.`]],
+["What happens when it fails",[`• <b>One by one</b> is safe and painfully slow, because the program sits idle through every wait.`,`• <b>Everything at once</b> is fast for a moment. Then hundreds of connections open, the website blocks you or your machine runs out of memory.`,`• <b>Carelessly</b> gives the worst kind of bug: half-written files, images that silently go missing, a program that never quite exits. Concurrency bugs rarely fail the same way twice, which is what makes them expensive.`]],
+["Meet the crawler",[`It fetches a page, reads the HTML, works out where each image lives and downloads them side by side, a few at a time. Five downloads run at once, and as one finishes the next starts. That is fast enough to feel instant and gentle enough not to look like an attack.`]],
+["What it teaches about backend work",[`• <b>Waiting is not working.</b> When a task spends its time waiting on a network, you can overlap many of them cheaply.`,`• <b>Put a ceiling on everything.</b> Unlimited parallelism is a bug, not a feature. Connections, threads and memory are all finite.`,`• <b>The easy concurrency is the kind where workers share nothing.</b> Each image is independent, so no two threads can disagree.`,`• <b>Finish properly.</b> A pool that is never shut down keeps a program alive forever.`,`• <b>Learn the standard library first.</b> Frameworks make more sense once you know what they are hiding.`,`It also showed me what this project was not facing. Nothing here can collide. XP Engine is the harder sequel, where many workers touch the same player’s score.`]],
+["Under the hood",[`• <b>Fetch.</b> The page is requested with Java’s built-in <code>HttpClient</code>.`,`• <b>Parse.</b> JSoup parses the HTML and selects the image elements.`,`• <b>Resolve.</b> Sources are often relative, like <code>/img/logo.png</code>, so each one is resolved against the page URL into a full address.`,`• <b>Download.</b> Each image becomes a task submitted to a fixed executor of 5 threads, and the bytes are written to local storage.`,`A fixed pool caps simultaneous requests, which keeps memory predictable and avoids hammering one server. Downloads are I/O-bound, so 5 threads spend most of their time waiting on the network. That is exactly why running them in parallel pays off.`,`@nums`]],
+["Honest limits",[`It handles a single page and does not follow links, and it has no retry logic yet. It is a learning project, not a production crawler.`]]],
+read:[["Netflix Technology Blog","Performance Under Load","https://netflixtechblog.medium.com/performance-under-load-3e6fa9a60581","cascading service failures","Why limiting how many requests are in flight at once keeps systems healthy. My fixed pool of five is the simplest version of that idea."],
+["Stripe","Designing robust and predictable APIs with idempotency","https://stripe.com/blog/idempotency","","The retry advice I would add next: wait longer after each failure and add some randomness, so many clients don’t retry in lockstep."],
+["Oracle","Java SE 17: ExecutorService","https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ExecutorService.html","","The official description of thread pools, how tasks are submitted and why a pool must be shut down."],
+["Oracle","Java SE 17: HttpClient","https://docs.oracle.com/en/java/javase/17/docs/api/java.net.http/java/net/http/HttpClient.html","","The built-in HTTP client the crawler uses to fetch pages and images."],
+["jsoup","jsoup: Java HTML parser","https://jsoup.org/","","Selecting elements with CSS-style queries and turning relative links into absolute ones."],
+["Brian Goetz et al.","Java Concurrency in Practice","https://jcip.net/","","The standard book on writing concurrent Java that stays correct."],
+["Google Search Central","Introduction to robots.txt","https://developers.google.com/search/docs/crawling-indexing/robots/intro","","How sites tell crawlers what they may fetch, the politeness rules my crawler should honour next."]],
+links:[["GitHub repo ↗","https://github.com/santhoshsharrma/java-image-crawler",1]]},
+
+"correlation-matrix-analyzer":{area:"Data analysis and machine learning",title:"Correlation Matrix Analyzer",scene:2,
+lede:`Before a model learns anything, someone should check whether the columns in the data are quietly telling the same story.`,
+meta:[["Stack","Vanilla JavaScript, Canvas, one static file"]],
+nums:[["4","Delimiters auto-detected"],["0–0.99","Adjustable threshold"],["3","AI providers supported"]],
+sec:[
+["The statement",[`Drop in a spreadsheet and the tool shows you which columns move together, which don’t, and which pairs are suspiciously alike. It then explains what that means in plain English.`,`It runs entirely in your browser, so your data never goes anywhere.`]],
+["The real-world scenario",[`You are handed a file of house prices with area, number of rooms, age of the building and price. Area and rooms obviously go together. But what about the ten columns you didn’t expect? Or a student-marks file where three subjects rise and fall almost identically? Before anyone builds a model, someone has to look.`]],
+["What happens when it fails",[`• <b>Duplicate information</b> goes into a model unnoticed. Results become unstable and hard to explain, and you drop the wrong column to fix it.`,`• <b>A bad file</b> gets read wrongly: a column of “N/A” becomes zeros, and a relationship appears that exists only because of the mistake.`,`• <b>A tool that quietly “fixes” things</b> is worse than one that fails, because you never learn that your numbers were adjusted.`]],
+["Meet the analyzer",[`You drop in a CSV. It reads the file, cleans what it can and tells you exactly what it did, compares every column against every other, and draws a heatmap. Click any square and you get a scatter plot of that pair. A slider lists the pairs that are suspiciously close, and a short written summary says what to do about them. I gave it a retro terminal look because I wanted it to feel like an instrument rather than a form.`,`An optional chat panel lets you ask questions about your own results, using an AI provider and a key that you supply.`]],
+["What it teaches about backend work",[`• <b>Never trust the input.</b> Real files have odd delimiters, blank rows and text in number columns. The first job of any system is to survive that.`,`• <b>Say what you did.</b> Every cleaning decision is printed in the terminal log. Silent assumptions are how wrong numbers get believed.`,`• <b>Keep the calculation separate from the interface.</b> The maths is a plain function that takes data and returns a matrix, which makes it easy to reason about and test.`,`• <b>Privacy by design.</b> Nothing is uploaded because nothing needs to be.`,`• <b>Explain, don’t only compute.</b> A number is not a result until someone can act on it.`]],
+["Under the hood",[`• <b>Parsing.</b> The delimiter is detected from comma, semicolon, tab or pipe. Comment lines are ignored. A column is kept only if at least half its values are numeric, and skipped columns are named.`,`• <b>Missing values.</b> Markers like <code>NA</code>, <code>NaN</code>, <code>null</code>, <code>?</code> and <code>-</code> count as missing. Fully empty rows are dropped and the remaining gaps are filled with the column mean, with a count reported.`,`• <b>The maths.</b> Pearson correlation from the sample covariance matrix (divided by n − 1) and each column’s standard deviation.`,`• <b>Reading it.</b> A heatmap on a −1 to +1 scale, a scatter plot with a regression line, r, r² and variance explained, and a threshold slider (default |0.90|) that lists pairs above it, strongest first.`,`• <b>Summary.</b> Overall correlation is graded strong above 0.6 and moderate above 0.35, the strongest and weakest pairs are named, and pairs above 0.9 trigger a multicollinearity note suggesting feature reduction or PCA.`,`• <b>Exports.</b> The matrix as CSV and a printable PDF report with the statistics, the matrix and the top ten pairs.`,`• <b>AI analyst.</b> Choose Gemini, Groq or Anthropic and paste your own key. It is sent only to that provider. The assistant is instructed to answer only about the current results and to decline anything else.`,`@nums`]],
+["Honest limits",[`Pearson correlation only sees straight-line relationships, so a strong curved pattern can show a low r. Filling gaps with the column mean is simple but shrinks the spread of the data, which is why the tool tells you how many values it filled.`]]],
+read:[["Uber Engineering","Monitoring Data Quality at Scale with Statistical Modeling","https://www.uber.com/blog/monitoring-data-quality-at-scale/","Good business decisions cannot be made with bad data.","Uber noticed that columns recorded together are correlated, such as trip duration and distance, and used that to simplify monitoring. The same idea I use for spotting redundant features."],
+["Wikipedia","Pearson correlation coefficient","https://en.wikipedia.org/wiki/Pearson_correlation_coefficient","","The definition and properties of r, the number every square in the heatmap is built from."],
+["Wikipedia","Anscombe’s quartet","https://en.wikipedia.org/wiki/Anscombe%27s_quartet","","Four datasets with the same correlation and completely different shapes. This is why clicking a square opens a scatter plot."],
+["Wikipedia","Multicollinearity","https://en.wikipedia.org/wiki/Multicollinearity","","Why near-duplicate columns make model coefficients unstable, and what the 0.9 threshold is warning about."],
+["scikit-learn","Permutation importance with multicollinear or correlated features","https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance_multicollinear.html","","A worked example of how correlated features confuse feature importance, and one way to handle them."],
+["MDN Web Docs","Canvas API","https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API","","The browser drawing API behind the scatter plot."]],
+links:[["GitHub repo ↗","https://github.com/santhoshsharrma/correlation-matrix-analyzer",1],["Live demo ↗","https://santhoshsharrma.me/correlation-matrix-analyzer/",0]]},
+
+"startup-funding-analysis":{area:"Data analysis and machine learning",title:"Startup Funding Analysis",scene:3,
+lede:`Money data is only useful if you can say where every number came from. This project placed 2nd of about 40 teams and became a published paper.`,
+meta:[["Stack","React, Recharts, Vercel"],["Result","2nd place, Best Project Award"]],
+nums:[["507 → 500","Raw to validated records"],["59","Issues in the quality log"],["2nd","Of about 40 teams"]],
+sec:[
+["The statement",[`A dashboard is a claim: “this is what the data says.” The claim is only as good as the cleaning that came before it.`,`This one turns Indian startup funding records into something you can read at a glance, and it keeps a written record of every problem found along the way.`]],
+["The real-world scenario",[`A student, a journalist or an early investor wants to know which sectors and cities attract money. They open a dataset of funding deals. Some deals appear twice, some amounts are negative, and some dates are written in three different ways or can’t be read at all.`]],
+["What happens when it fails",[`• A sector looks like it is booming because one deal was counted twice.`,`• A negative amount quietly subtracts from a total.`,`• Rows with unreadable dates are dropped without a word, so a whole month looks dead.`,`Then someone makes a decision, or writes a paper, on top of it. Charts built on dirty data are confidently wrong, which is worse than being visibly empty.`]],
+["Meet the project",[`It was built for an academic project showcase in August 2026. I led a team of three, and about 40 teams and 120 participants took part. We came second in the Best Project Award.`,`We cleaned 507 raw records into 500 validated deals, logged 59 problems in a data-quality log, and put the result on a React dashboard deployed on Vercel. The same analysis became a co-authored paper in the International Journal of Data Science and IoT Management System.`]],
+["What it teaches about backend work",[`• <b>Validate at the boundary.</b> Bad data is cheapest to stop at the door.`,`• <b>Keep an audit trail.</b> The quality log works the way the event table does in XP Engine: every change leaves a row, so any number can be traced.`,`• <b>Decide what to trust, and write it down.</b> Most data work is judgement calls. A written judgement can be questioned and improved.`,`• <b>Ship it.</b> A deployed dashboard that a judge can open on their phone teaches more than a notebook on a laptop.`,`• <b>Lead by making the standard visible.</b> With three people, a shared log kept us consistent.`]],
+["Under the hood",[`• <b>Cleaning.</b> Duplicates resolved, invalid negative amounts removed, unparseable dates handled, then each record validated.`,`• <b>The log.</b> 59 issues recorded, so every dropped or corrected record has a reason attached.`,`• <b>Dashboard.</b> React with interactive Recharts charts, deployed on Vercel.`,`• <b>Paper.</b> “Startup Financial Funding Trends and Investment Insights”, co-author, Vol. 5, No. 3, pp. 1411–1417 (Sep 2026).`,`@nums`]],
+["Honest limits",[`Five hundred validated deals is a small sample, so the dashboard describes this dataset and not the whole market.`]]],
+read:[["Uber Engineering","Operational Excellence in Data Quality","https://www.uber.com/blog/operational-excellence-data-quality/","","How Uber standardised data-quality tests and alerting across thousands of datasets. My log is the small, human version of the same habit."],
+["Uber Engineering","D3: An Automated System to Detect Data Drifts","https://www.uber.com/blog/d3-an-automated-system-to-detect-data-drifts/","","Why watching things like the percentage of missing values catches problems early, and why people can’t check every column by hand."],
+["Hadley Wickham","Tidy Data","https://vita.had.co.nz/papers/tidy-data.pdf","","The paper that sets out what clean, analysis-ready data looks like and why it saves time later."],
+["pandas documentation","Working with missing data","https://pandas.pydata.org/docs/user_guide/missing_data.html","","The standard ways to find, drop and fill gaps in a dataset, and the trade-offs of each."],
+["Great Expectations","Data quality documentation","https://docs.greatexpectations.io/","","A toolkit for writing data-quality checks as tests, the automated cousin of my written log."],
+["Recharts","Recharts: a React charting library","https://recharts.org/","","The library behind the dashboard’s interactive charts."]],
+links:[["Live demo ↗","https://startupfunding-analysis.vercel.app/",1]]},
+
+"veritas-detection-engine":{area:"Data analysis and machine learning",status:"In development",title:"Veritas Detection Engine",scene:4,
+lede:`A detector that says “fake” with confidence is only useful if it also knows when it is out of its depth.`,
+meta:[["Stack","PyTorch, ONNX Runtime, FastAPI, LangGraph, pgvector"]],
+nums:[["0.998","AUC, same source"],["0.510","AUC, unseen BigGAN"],["0.000005","ONNX vs PyTorch gap"]],
+sec:[
+["The statement",[`Veritas is an AI-content detector built around one uncomfortable question: how do you know when the detector itself is wrong?`,`It treats the model as one voice among several and reports how much to trust the verdict.`]],
+["The real-world scenario",[`A newsroom gets a striking photo from an unknown source. A moderator has to decide whether a profile picture is real. A parent gets an image that looks too perfect. Detectors advertise accuracy above 98%, so people believe the verdict.`]],
+["What happens when it fails",[`• <b>A false accusation.</b> A real photo is labelled fake and someone is called a liar.`,`• <b>False comfort.</b> A new image generator appears, the detector has never seen its output, and fakes pass as real.`,`• <b>Confident and wrong.</b> The worst case is a clean “98%” on something the model never learned about. I measured this directly: a detector with 98.4% accuracy fell to chance on a generator it had not seen.`]],
+["Meet Veritas",[`Veritas combines several signals into one explainable report: an image model, text statistics, an agent that weighs them, and eventually a store of known fingerprints. The goal is not a better single number. It is an honest answer that includes its own uncertainty. It is a research project, still in development.`]],
+["What it teaches about backend work",[`• <b>Test on what the model has never seen.</b> A score on familiar data tells you almost nothing about the real world.`,`• <b>Hunt for shortcuts.</b> Real images were JPEG and fake ones were PNG, so a model can “detect” the file format instead of the fake. Matching the preprocessing removes that.`,`• <b>Run a control experiment.</b> It separates “the data changed” from “the generator changed”, so a drop is blamed on the right cause.`,`• <b>Keep training and serving apart.</b> The model is exported to ONNX and served behind an API, so the application needs no training stack.`,`• <b>Report limits next to results.</b> The limitations are on this page because they belong there.`]],
+["Under the hood",[`• <b>Image signal (built).</b> 32×32 JPEG quality-75 preprocessing feeding an EfficientNet-B0, exported to ONNX. The ONNX output matches PyTorch within 0.000005.`,`• <b>Text signal (built).</b> Burstiness statistics.`,`• <b>Agent (skeleton).</b> A LangGraph agent that weighs the signals and writes the report.`,`• <b>Serving (next).</b> FastAPI in front of it.`,`• <b>Fingerprints (planned).</b> A pgvector cache of known fingerprints.`,`The test split is evaluated once and never tuned against. Fixing GPU starvation brought epochs down to about three minutes. Performance is measured as AUC, where 0.5 is a coin flip:`,`@nums`,`• CIFAKE, same source as training: 0.998`,`• GenImage, Stable Diffusion: 0.854`,`• GenImage, Midjourney: 0.600`,`• GenImage, BigGAN: 0.510, effectively chance`,`That fall across generators is the finding, and the reason Veritas reports uncertainty instead of a bare label.`]],
+["Honest limits",[`One generator, 32×32 images. It is unreliable on modern or unseen generators. The 12.4% false-positive rate on GenImage is inflated by downscaling. This is a research project, not a moderation system.`]]],
+read:[["Meta AI","Deepfake Detection Challenge Results: An open initiative to advance AI","https://ai.meta.com/blog/deepfake-detection-challenge-results-an-open-initiative-to-advance-ai","generalize to unforeseen examples","Meta’s own challenge, with more than 2,000 participants, kept returning to the same lesson I measured: detectors must handle what they haven’t seen. Its top public model reached only 82.56% average precision."],
+["Tan and Le","EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks","https://arxiv.org/abs/1905.11946","","The paper behind the EfficientNet family that the image signal is built on."],
+["Bird and Lotfi","CIFAKE: Image Classification and Explainable Identification of AI-Generated Synthetic Images","https://arxiv.org/abs/2303.14126","","The dataset of real and AI-generated images used for the same-source result."],
+["Zhu et al.","GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image","https://arxiv.org/abs/2306.08571","","The benchmark with many different generators, which is what exposes the drop to chance."],
+["ONNX Runtime","ONNX Runtime documentation","https://onnxruntime.ai/docs/","","How exported models are run outside the training framework, and how to check they behave the same."],
+["LangChain","LangGraph documentation","https://langchain-ai.github.io/langgraph/","","The framework for the agent that weighs the signals and writes the report."],
+["pgvector","pgvector: vector similarity search for Postgres","https://github.com/pgvector/pgvector","","The extension planned for the fingerprint cache."]],
+links:[["GitHub repo ↗","https://github.com/santhoshsharrma/veritas-detection-engine",1]]},
+
+"spoken-words-refined":{area:"AI",title:"Spoken Words Refined",scene:6,
+lede:`People speak in drafts. Writing wants a final version. This app turns one into the other.`,
+meta:[["Stack","Lovable, TanStack Start, Vite, TypeScript, Bun"]],
+nums:[["4","Writing styles"],["1","Tap to try"]],
+sec:[
+["The statement",[`You speak, it listens, and you get text you could actually send. The goal is the difference between what you said and what you meant.`]],
+["The real-world scenario",[`You walk out of a meeting with three ideas and a long walk home. You dictate them into your phone. The transcript is full of “um”, restarts and sentences that never end, and you still have to turn it into an email to your manager.`]],
+["What happens when it fails",[`• <b>It changes your meaning.</b> A rewrite that adds a promise you never made is worse than a messy transcript.`,`• <b>The tone is wrong.</b> A casual voice note sent as a casual email to a senior person lands badly.`,`• <b>Your voice goes somewhere you didn’t expect.</b> Anything that handles speech has to be careful with it.`,`• <b>It is slow or flaky.</b> People stop using a tool that makes them wait.`]],
+["Meet Spoken Words Refined",[`You record what you want to say and choose how it should sound: Professional, Casual, Concise or Email. The app returns clean text in that style, ready to copy. One clear action, one obvious result.`]],
+["What it teaches about backend work",[`• <b>An AI feature is a backend feature.</b> It needs validation, error handling, timeouts and a plan for when the provider is down.`,`• <b>Keep secrets off the client.</b> API keys belong on a server, never in code that ships to a browser.`,`• <b>A style is a contract.</b> Each style is a precise instruction. Saying exactly what you want is most of the engineering.`,`• <b>Cost and speed are design constraints.</b> A free tier and a fast response shape the product as much as the code.`,`• <b>Ship small, then improve.</b> The app is live, and each improvement can be tested on real use.`]],
+["Under the hood",[`• <b>Stack.</b> Built in Lovable on TanStack Start with Vite and TypeScript, running on Bun.`,`• <b>Flow.</b> Speech becomes a transcript, the transcript goes through a polishing step shaped by the chosen style, and the result is shown for copying.`,`• <b>Next.</b> The polishing step is moving to Groq’s free tier, with a history of past polishes, a clearer landing section and a smoother try-it flow.`,`@nums`]],
+["Honest limits",[`A polish can rephrase more than you want, so read the result before sending it. History and the Groq move are still on the way.`]]],
+read:[["OpenAI","Introducing Whisper","https://openai.com/index/whisper/","improved robustness to accents, background noise and technical language","A look at how modern speech recognition handles messy real-world audio, and why voice interfaces are now practical for ordinary applications."],
+["Stripe","Designing robust and predictable APIs with idempotency","https://stripe.com/blog/idempotency","","The same retry-with-backoff advice applies when my app calls a third-party AI service that sometimes fails."],
+["Radford et al.","Robust Speech Recognition via Large-Scale Weak Supervision","https://arxiv.org/abs/2212.04356","","The Whisper paper, on how a speech model trained on varied audio copes with accents and noise."],
+["OpenAI Help Center","Best practices for API key safety","https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety","","Why keys belong on a server and never in browser code, which shapes how the polishing step is called."],
+["Groq","Groq documentation","https://console.groq.com/docs","","The provider the polishing step is moving to, and its free-tier limits."],
+["TanStack","TanStack Start","https://tanstack.com/start","","The full-stack framework the app is built on."]],
+links:[["Live demo ↗","https://spoken-words-refined.lovable.app",1]]}
+};
+
+var pj=document.getElementById("pj"),home=document.getElementById("home"),pgEl=document.getElementById("pgc"),pick=document.getElementById("pick"),pkc=document.getElementById("pkc"),base=document.title,saveY=null;
+function plateFor(s){var c=document.createElement("canvas");c.width=120;c.height=68;var x=c.getContext("2d"),im=x.createImageData(120,68),f=S2[s];
+ for(var y=0;y<68;y++)for(var q=0;q<120;q++)put(im.data,(y*120+q)*4,f(q*.5,y*76/68),q,y);x.putImageData(im,0,0);return c}
+function body(sec,p){return sec.map(function(s){var h='<h2 class="bd">'+s[0]+'</h2>',out=[],ul=[];
+ function fl(){if(ul.length){out.push("<ul>"+ul.map(function(i){return"<li>"+i+"</li>"}).join("")+"</ul>");ul=[]}}
+ s[1].forEach(function(t){if(t=="@nums"){fl();out.push('<div class="nums">'+p.nums.map(function(n){return"<div><b>"+n[0]+"</b><span>"+n[1]+"</span></div>"}).join("")+"</div>")}
+  else if(t.indexOf("• ")==0)ul.push(t.slice(2));else{fl();out.push("<p>"+t+"</p>")}});fl();return h+out.join("")}).join("")}
+function reads(p){return'<h2 class="bd">Further reading</h2><p>The ideas on this page were not invented here. These are the write-ups, papers and docs I learned them from.</p><ul class="rd">'+p.read.map(function(r){
+ return"<li><b>"+r[0]+'</b> · <a href="'+r[2]+'" target="_blank" rel="noopener">'+r[1]+' ↗</a><br>'+(r[3]?'<q>'+r[3]+"</q> ":"")+r[4]+"</li>"}).join("")+"</ul>"}
+function render(slug){var p=PJ[slug];
+ pgEl.innerHTML='<div class="k">'+p.area+(p.status?' · <span class="dv">'+p.status+'</span>':'')+'</div><h1 class="bd">'+p.title+'</h1><p class="lede">'+p.lede+'</p>'+
+ '<dl class="fx">'+p.meta.map(function(m){return"<div><dt>"+m[0]+"</dt><dd>"+m[1]+"</dd></div>"}).join("")+'</dl><figure class="fg" id="pgf"></figure>'+
+ '<div class="pb">'+body(p.sec,p)+reads(p)+'</div>'+
+ '<div class="end">'+p.links.map(function(l){return'<a class="b'+(l[2]?' p':'')+'" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>'}).join("")+'</div>';
+ document.getElementById("pgf").appendChild(plateFor(p.scene));document.title=p.title+" — Santhosh Sharma"}
+/* chooser: clicking a project group asks which one to read (names only) */
+function openPick(gi){var g=G[gi];if(g[1].length==1){location.hash=g[1][0][1];return}
+ pkc.innerHTML='<div class="k">'+g[0]+'</div><h2>Which one do you want to read?</h2><div class="pcs" style="--n:'+g[1].length+'">'+g[1].map(function(p){return'<a class="pc" href="#'+p[1]+'"><canvas width="60" height="76" data-s="'+p[2]+'"></canvas><div class="tx"><span class="nm">'+p[0]+'</span><span class="rd2">Read the write-up</span></div></a>'}).join("")+'</div>';
+ pkc.querySelectorAll("canvas").forEach(function(c){var x=c.getContext("2d"),im=x.createImageData(60,76),f=S2[+c.dataset.s];for(var y=0;y<76;y++)for(var q=0;q<60;q++)put(im.data,(y*60+q)*4,f(q,y),q,y);x.putImageData(im,0,0)});
+ pick.hidden=false;requestAnimationFrame(function(){pick.classList.add("o")})}
+function closePick(){pick.classList.remove("o");setTimeout(function(){pick.hidden=true},300)}
+document.getElementById("gp").addEventListener("click",function(e){if(e.target.closest(".gl"))return;var g=e.target.closest(".g");if(g&&e.target.closest(".go"))openPick(+g.dataset.g)});
+pick.addEventListener("click",function(e){if(e.target===pick||e.target.closest("#pkx")||e.target.closest(".pc"))closePick()});
+addEventListener("keydown",function(e){if(e.key==="Escape"&&!pick.hidden)closePick()});
+function route(){var h=location.hash.slice(1),p=PJ[h];
+ if(p){if(!home.hidden)saveY=L?L.scroll:scrollY;render(h);home.hidden=true;pj.hidden=false;document.body.classList.add("on-pj");tog(false);if(L){L.resize();L.scrollTo(0,{immediate:true})}else scrollTo(0,0)}
+ else{var was=home.hidden;home.hidden=false;pj.hidden=true;document.body.classList.remove("on-pj");document.title=base;if(L)L.resize();
+  if(was){var el=h&&document.getElementById(h),y=(h=="groups"&&saveY!=null)?saveY:null;setTimeout(function(){if(y!=null){if(L)L.scrollTo(y,{immediate:true});else scrollTo(0,y)}else if(el){if(L)L.scrollTo(el,{immediate:true});else el.scrollIntoView()}else if(L)L.scrollTo(0,{immediate:true});else scrollTo(0,0)},30)}}}
+addEventListener("hashchange",route);route();
+
+var n=0;function loop(t){if(L)L.raf(t);if(++n%2==0){orb(t);for(var i=0;i<3;i++)if(vis[i])art(i,t)}stack();requestAnimationFrame(loop)}
+if(rm){orb(0);for(var i=0;i<3;i++)art(i,3000)}else requestAnimationFrame(loop);
 })();
 </script>
 </body>
